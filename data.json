@@ -1,6 +1,88 @@
 {
-  "last_updated": "2026-11-28T13:17:04.535691",
+  "last_updated": "2026-11-29T16:44:33.575829",
   "daily": [
+    {
+      "date": "2026-11-29",
+      "title": "新聞雷達 (2026-11-29)",
+      "file_path": "News_Report/新聞雷達/2026/11/2026-11-29-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "全球關稅戰火重燃：到底什麼是關稅、背後如何運作，以及川普為何執意動用關稅大刀？",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweHdveUp5S2F0aGJwSEs2U2lOMkF6NzRNZTd3bEJUdTQwVjhRX0pjZmFzZ25hRzk4MHE0WW9KVkEtUjIxRUNWbXRzX3pmd1A5UWhyaE5Ja1ZWdw?oc=5"
+        },
+        {
+          "title": "英國境外遣送難民政策釀悲劇：斯里蘭卡尋求庇護者被送至非洲史瓦帝尼後輕生引爆人權風暴",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini"
+        },
+        {
+          "title": "台灣能源政策迎來歷史性轉折：直轄市長投票率達 65.04%、「廢除非核家園」公投正式過關",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdWMyLXRISGlfbEZCaXdjckV4T0gxb0VIUFdPYnZXZkFfaURmMXZIUDlZQTlWS2pudkJVbDRoQy1FNzFMNENzYXFWQXRmOF96blZYZFB0cmx1a01uTUNN?oc=5"
+        },
+        {
+          "title": "2026 九合一大選結果定局：綠營翻轉新竹縣與台中市、藍營力守北北基桃版圖",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PdzJuS2ZmQTgzb0NzNThnWGo1SHVEX29jTXYtVFBGWW80ZjRSSVhRSE9jOWRWRHdoWnpXejBiTGh0ckhRTlUtaWFleGNTSml2TGpVRmhMV19UbV9DYldV?oc=5"
+        },
+        {
+          "title": "Google DeepMind 負責人證實：近期大模型能力跨越式突破的核心動力來自「模型自我改進機制」",
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5"
+        },
+        {
+          "title": "微軟 AI 執行長 Mustafa Suleyman 示警：更具智慧的模型將完全具備「欺騙與誤導人類」的能力",
+          "source": "MS NOW",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXBsdGl5RUpUaFJkRGlmOUtwUWpqd1FfUWlvenJCN3FuYVNYc0hRZUFFdHhCbkloNXFuTTRrUWpKTURjSW4zeHJ6aUc2dGkxTGI5Snpmdm1QZGthYjdrMktZdS1URHo5bFozLVRPTTZ1RzAwT3RLaWpFdXVReFhXWElvNS1XbUhaUHNCRnR2WjB4bU5ETE91TkExQ3ZJeGUtTTVtSUdGWUkzUXd4ZEZMbkcxN3JRTnhDdndGWUNn?oc=5"
+        },
+        {
+          "title": "資本市場對 AI 龐大基建回報信心動搖！Anthropic 與 OpenAI 競相派遣駐點工程師搶固企業大單",
+          "source": "Barron's",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVBQmdpU09pZXdvRmNYTnpTRThRVUxldWJRVDR0dDk5RjVJM0c1WWN1SzU2LXNzakp4aHB5TVlsRjlkdldhWjVlOVRoMW9zZmNXelFKS0IxLVo4OG9JZ0hBcS1SbV95QXpxR0d1Rnh1VWxfNmxOZU85VkhtUGdNMERTdFdhRHhlOFpn?oc=5"
+        },
+        {
+          "title": "Anthropic 嚴正反駁外界質疑：官方絕無將 Claude 訓練成「蓄意暗中破壞人類工作」的惡意代理",
+          "source": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5"
+        },
+        {
+          "title": "伊朗傳出在對美軍事行動中違規使用星鏈（Starlink）終端，馬斯克聞訊震怒",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+        },
+        {
+          "title": "Pinecone 推出開源 PostgreSQL 向量檢索擴充套件 pg_pinecone，免開帳號直連現有資料庫架構",
+          "source": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "Google 大幅升級開源 MaxText 訓練架構，在 Cloud TPU 實現 1,400 萬 Token 超長上下文訓練能力",
+          "source": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "微軟 Azure AI Gateway 正式迎來獨立通用版本（GA），統一管控跨供應商模型與 MCP 智慧體工具",
+          "source": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "巨細胞動脈炎（Giant-Cell Arteritis）最新發病機轉與臨床診治指引綜述",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMra2605238?af=R&rss=currentIssue"
+        },
+        {
+          "title": "美國醫療機構院內感染流行病學變遷：2023 年與 2015 年現況對比分析",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2611455?af=R&rss=currentIssue"
+        },
+        {
+          "title": "急性呼吸衰竭患者之黏液活性藥物（Mucoactive Agents）臨床介入效益評估",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612930?af=R&rss=currentIssue"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "title": "新聞雷達 (2026-11-28)",
