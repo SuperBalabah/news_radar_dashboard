@@ -1,6 +1,93 @@
 {
-  "last_updated": "2026-11-30T08:26:48.434557",
+  "last_updated": "2026-12-01T08:14:45.139331",
   "daily": [
+    {
+      "date": "2026-12-01",
+      "title": "新聞雷達 (2026-12-01)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-01-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "西班牙大選右派變天：人民黨與極右派 VOX 聯合席次過半，桑切斯八年左翼執政告終",
+          "source": "轉角國際udn Global",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HVG5QSEl2YXp3YWtFcVNBNlpqV1lHbjFTMmwwSEstaERXRjdQQVVQbVlsS1phblZ5bV9YZ2k1QXEyTDFPSzJ3Vl84U0pwWGFMZFE0Rk04MmQ5SFhQOFVFakUyamFsUdIBa0FVX3lxTE5OY2ZOTlhKeXdZTFJocnR3YzRSU0dySlkwWFRrQzNVX3VGZm1oMW5tRzNZYXVmeXhLN0FkTk9GQlBJTWZKcTRmY25rTXBLZno5S1llZFJqX19GMHZCeWdRN0JIZzA4UEVPRVJN?oc=5"
+        },
+        {
+          "title": "衛報踢爆美軍與阿聯酋在索馬利亞展開秘密幽靈空襲，造成大量無辜平民慘遭殃及",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+        },
+        {
+          "title": "輝達 GB300 伺服器驚傳流入中國？技嘉火速澄清：樣本出貨完全合規、若客戶違規轉售立即斷供",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TT1JWd3pNSEVWYXRUWmRwM3h2MTB6R1B3enY0eWR1bTBsby1nUDVjVjNTamJJcG0tM1I5dmZ2dU5JV3FXRXJOTDZjdWhIcmZCY3Q2VGthYUkySjcxRkE?oc=5"
+        },
+        {
+          "title": "醫療體系警報大作！全台兒科醫師荒持續惡化，就連龍頭台大兒醫也首度招不滿",
+          "source": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZaWtFT3lxQWM1dFpNRWdYU2JvMDRpOEJXSzZlaUxURE1UUmNqc001cXl0OXZqV2F6ekwtYklvMmFkcGlrU3QxYzB0SXFJZENP0gFWQVVfeXFMTmFTbzlTeVQ5ZU5sQUU3eEdGOTBnUzcwVmQtcWVuR1pEREVVRk1qdjEybm1DTnQzU21aLTFEV2R5VDVtRUMxaHVNc2ZyV1RTRzFsNGsxNHc?oc=5"
+        },
+        {
+          "title": "亞馬遜突襲推出 AI 原生 Docs、Sheets 與 Slides，全面向微軟與 Google 辦公軟體帝國宣戰",
+          "source": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEFDOVE2ZjJ0X1NTY2dtdkNPVWZfT1lZa3M3S3YyTVlVbFEwVFhQNnkwSlp4NEtmS0pNZ0lmdjBybV95dmd4RVo5Q2swNnN5NnNQX3hkbUduSHBwd0dqT2xfOXV4R2RzaVlXbzJTSTF3aTB1a0xJZVRDWlJRQWtpV2t1UnlLM1V2a1YxOGsyb1drOU0ycW1GNFJQWXptWUdfYVJmVHlkU20xcldTS0tNcWxBVllPcU51?oc=5"
+        },
+        {
+          "title": "Anthropic 證實發現後量子加密演算法數學破綻，震動美國國安密碼標準",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5"
+        },
+        {
+          "title": "Anthropic 股價首度強勢飆破 100 美元！執行長 Amodei 主動呼籲為「AI 自我進化」訂立法定速限",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5"
+        },
+        {
+          "title": "Google 搜尋服務紀錄推出全新「模型訓練控制」開關，賦予用戶隱私主控權",
+          "source": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTRxX1Jvc2Zyckt2c18xVFRVeGdQWm5LX3c0d1l4NWJQOURCaGNzeFBkVU1qcW1Fdm1LeWdwcjNpYkowSEVRbmFEYTlicmN0bFdheEVXYXRWQVZDQ2U4ZW91SWpzWlJTSW13Y3R3VmN6cHlNWTBQRjlCVUdpTXp0WDlBZWFnaERyWFpkUWRuSUhaa0x3ZDVN?oc=5"
+        },
+        {
+          "title": "DoorDash 開源全新解耦式架構：檢索與推理徹底拆分，LLM 搜尋成本暴跌 98%",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "輝達深陷執行長黃仁勳風暴餘波！外媒爆料董事會正研擬「全面大換血」以平息治理爭議",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+        },
+        {
+          "title": "微軟 Foundry 推出生產級智慧體「自我優化閉環」：以即時軌跡動態升級 Agent 技能與提示詞",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "美國保險巨頭 Allstate 全球系統癱瘓邁入第二週！員工無奈上 Reddit 求助自救",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+        },
+        {
+          "title": "arXiv 前沿論文：Gated Delta 網路結合滑動窗口注意力機制，實現「一詞多學」長序列極限建模",
+          "source": "arXiv",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mSU02amxjWThjYmVIUHpUZ3phSlBDX0lEcExSOWMwM09uQkd5THVlSW9hQlBpSFZPNEN1ek5vOFNxcm5iR21R?oc=5"
+        },
+        {
+          "title": "步行速度慢的人真的老得更快？大規模臨床隊列證實行走步伐為全身生物衰老之核心指標",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80R2Q2UWRYMEx0V05uM0NlWXhXRFlxa0lidVRYalItSmV4cjd6RFJjU1o1THg3WTdBS09GOWlTeVJDSU5Jbi1jWXI5TUVQeGZ5OERxd1dIVUVvWHhEQ1RqaDJ1ZkplSjJncDdWczhVY2lBLXFU?oc=5"
+        },
+        {
+          "title": "超前部署下一次強聖嬰現象：全球前瞻分析示警熱帶地區高溫死亡率暴增，呼籲衛生體系建立預防決策標準",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04805-9"
+        },
+        {
+          "title": "邁向「健康一體 (One Health)」主動監測：從被動追蹤病原轉向預測生態轉變與疾病跨物種傳播",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04773-0"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "title": "新聞雷達 (2026-11-30)",
