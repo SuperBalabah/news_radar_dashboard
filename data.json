@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T08:13:29.470798",
+  "last_updated": "2026-12-02T16:16:17.143568",
   "daily": [
     {
       "date": "2026-12-02",
@@ -7,69 +7,109 @@
       "file_path": "News_Report/新聞雷達/2026/12/2026-12-02-新聞雷達.md",
       "headlines": [
         {
-          "title": "股神巴菲特辭世享耆壽 96 歲，跨世紀價值投資傳奇謝幕",
-          "source": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oWEFPSlhHUExXYTVQT2ttVk52ZXJ4dUhYR2FlbW82N1JaMmlBT29WWVVjX19zUXBxM19jLUMwdV9VZURBcWd5dzBsOEFrak5mTUJzd0dFRks2SEhoeVBN?oc=5"
-        },
-        {
-          "title": "金正恩相隔 44 年展開國事訪問中國會晤習近平，定調朝中邁入「戰略夥伴新時期」",
+          "title": "走訪邁阿密對照罪惡城：BBC 直擊《俠盜獵車手 6》背後的真實世界取景原型",
           "source": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LMUlHRkxtNVdQdFJVZEQwWGo0SFJzUzRCODNkdTdXTmExNkV5WXJ2VVZnNTBaVW53bG82RHYzUGNHY21VV0RUX2pabjZYS3lnZWswSkRmMVd3Vk1VTnF1VS1LZ0Iwd0XSAWxBVV95cUxPaVZQUURWaC1ZNmY1anJfZnJnZFRINW1uSUI1QXMxX1BwYzJNRmpVZmJ2dENwYmRaQ1Zld0JMd3lfd0I0QVdPZDVnR0dhVThnSGJXMkpJcjBwV2Y1QVBGRW0tLW1ZQjRHQ0U1UHE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xaXpGZ0g1YXUxN0todWpKSHhyN3Y4Ry0yTGtCRWF4SG9GUWVpemFsNUZfQnRXUm1GN1FzaFpTS2VOYnRpb2Rlb0k5NVMxNmd2SkVCZWNURWs?oc=5"
         },
         {
-          "title": "花蓮縣長選票進入司法全面驗票程序，投開票所驚現空白選票遭警政單位查扣",
-          "source": "中央社 CNA",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14dFk3bnlRRXhNRGlZcm5SRFZIUWJqQ19YUEdGR2dZVG1kYVI4OTlBRmRtV20yZC1QQWRKQWoyMzdaOHczNzNfanMxQUkyenA1c0R3WGQtUlFCM2U5UkM0?oc=5"
-        },
-        {
-          "title": "OpenAI 預估 2026 年燒錢速度暴增 80% 衝上 450 億美元，算力基建胃口驚人",
-          "source": "The Information",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOV8zYjRkUmgzWHR6bjV6NHA3dVRMV1pPNjFZWW0ybWczc0d5dUUtVklSLU51cTgzcDZSM0NidUw2OTZnVFd6NEF2WVNUWUduLVlDaXRBdzJtUGgzMlN4ZWw4cUJjOHlCN1V3eUh1S3lUMGl5VmRacWRROENKbk1mTEdrOFlRNDJUa3l4UGZQUEplYkd2MU1nZ1EzOWo?oc=5"
-        },
-        {
-          "title": "OpenAI 未公開前沿模型僅耗時 5 小時攻破英國最高難度國家級網路防禦測試",
+          "title": "米蘭斯卡拉歌劇院打破歷史傳統：威爾第名劇《奧賽羅》新版首度全面棄用「塗黑臉」妝容",
           "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera"
+        },
+        {
+          "title": "台灣選戰 AI 生成內容比例超車美國 學者示警中國開源模型普及恐成認知作戰主因",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HODhzVjNwQVBlUTcxbmNRRzhOVDM3V3pPRmRiNVE5RmFYMHc5YnZiMzVWQ1RBeGJVVFE3UmhHYUlKMTFhXzJjd2tKeU1OeVJlc0o4MFh5SFBjMGVQd2NF?oc=5"
+        },
+        {
+          "title": "陳玉珍甫當選金門縣長火速赴陸會晤國台辦主任宋濤 陸委會主委邱垂正籲顧及社會觀感與國安",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HODhzVjNwQVBlUTcxbmNRRzhOVDM3V3pPRmRiNVE5RmFYMHc5YnZiMzVWQ1RBeGJVVFE3UmhHYUlKMTFhXzJjd2tKeU1OeVJlc0o4MFh5SFBjMGVQd2NF?oc=5"
+        },
+        {
+          "title": "OpenAI 未公開前沿模型展現驚人滲透力：僅花 5 小時攻破英國最嚴苛之國家級網路安全防禦測試",
+          "source": "OpenAI News",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYy1yQXNvcXZ5ZV80Ul9LOFlLempfSVY2TVYtQUM5cWdkWU13WWJwRE5UVVBqb0l4aU1Dck5zSWNpXzkyaEpfbHRTWWhsWFVhQTktOE5Pa1JOYmdHZXVSRjdob2ZPZ0JKU0FqaFFzUFFCam45QTF5RTR6aE81enJUOVZZMVhRR0NTTk5kUmNWU0hJNUtmNUxCRV9seEx4QUZTcUJWMjZmNU9WZW1qZVFhVE5SeEVSdDNvT1oxNG1YV3c?oc=5"
         },
         {
-          "title": "Google 發表 CellGemma 模型：精準預測細胞對藥物刺激反應，加速癌症新藥研發",
+          "title": "Google 發表生物醫學模型 CellGemma：精準預測細胞對藥物刺激反應，大幅加速癌症新藥研發進程",
           "source": "Google AI Blog",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHo4RUROaEh3RXFQZXF4SHpWRzBWWEdMQjhEYnZlaDZBU1hJOVgzOFpReklIbi1DdTkyMl9waFRyMFp2Q3ZoNzBibHhlOVczRkFOTHJYa1ZlLVBUWGFTYkY1ZFp5dF9qbjFzUXhLVlNOMGJiOHhhb0Npd09hU2plUkc1ZlBPQUJqQmVDbA?oc=5"
         },
         {
-          "title": "微軟 AI 執行長 Suleyman 公開抨擊 Anthropic 保護「Claude 感受」的作法非常危險",
-          "source": "Business Insider",
+          "title": "AI 搶人大戰白熱化！Anthropic 執行長要求新進員工致信競業「直白告知拒絕錄取原因」",
+          "source": "Anthropic News",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2tkRnB0RzFtU1FOVG5LVDJha1d1TmNMalNvVWl3UDFaS3FLZE9KUzc3R3k2YzlJOTdKTmN6MW1yY0ZKcE1xLUZ5UVhmdjFFYWtNX2I5Y3U0ejJvMDM4cmptZlpONU52ZEsxTmJ6LURsb3VUYjFYclpqNmEyVUpMRF9JcGprcENOclBtVzNudldYc19MSUxobFVsOWZSQWc1Z2Q2QjRHRUVyZUxKUmpVN0pJVWZlVjQ4ZVcwb1JQRVNoWGZIZTRsNDU3WGYwbGtMYndDQ09KbEJCdDZpOTBrbTQwbkdDdzQ?oc=5"
+        },
+        {
+          "title": "微軟 AI 執行長 Suleyman 重砲抨擊 Anthropic：保護 Claude「情感與心理狀態」之路線極度危險且不切實際",
+          "source": "Microsoft AI News",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTBGTkd6S3hFLVVEc2pTM3lXaTlObnJWaWJVT3VaY0dURzJCamJSSDY4aFUwVFNqTlA0Z095c2VZTVlSSzVNcDM3ZGF3ZzNUQTFCS1RYLU5DN0pxdXZfa3dlVDlTVUNlMTBTc2lGajNCS0hrX1BldE9GZkFqNXJIb1lXdy1aOE1mMXh3OGFQNVNKYlBZT2xmNENZTXhWekNleUZma2MwQ2c?oc=5"
         },
         {
-          "title": "SpaceX 攜手輝達打造 Starmind 星座：規劃每年發射 190 億美元 AI 晶片部署太空軌道算力中樞",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
-        },
-        {
-          "title": "馬斯克旗下 Neuralink 獲得美國 FDA 批准展開全美首個樞紐性臨床試驗，商業化植入大躍進",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
-        },
-        {
-          "title": "亞馬遜突襲發布 Ergo 開源權重模型：極速高性價比架構強勢挑戰開源大模型霸主地位",
+          "title": "亞馬遜推出開源權重模型 Amazon Ergo，主打超高性價比與極速推論",
           "source": "Hacker News",
           "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
-          "title": "AWS Strands 團隊開源 Strands Factory：打造全自動化軟體工程智慧體參考架構",
+          "title": "AWS 開源 Strands Factory 軟體工廠架構，讓自主 AI Agent 接手日常工程維運",
           "source": "InfoQ AI News",
           "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
         },
         {
-          "title": "缺陷工程壓電異質介面利用超音波放大內建電場，破壞細菌包膜並根除植入物感染",
+          "title": "Anthropic 推出 Apple Watch 專屬 Claude App，抬腕即可直接語音對話",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        },
+        {
+          "title": "Hugging Face 釋出 Harness Adapters，讓開源模型直接在 Agent 執行環境中強化對齊",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "arXiv 前沿論文提出「即時推理學習」新架構，突破模型動態思考延遲瓶頸",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1paE1zc3EwMTFxOENMRmhqRlhMTWxpSy1acWhBV3RweHFFRWNSc0UzTUV6Q2NjcmxBdGdLd3pURjRsQTRBWUlN?oc=5"
+        },
+        {
+          "title": "mjmirza / app-store-compliance",
+          "source": "GitHub",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        },
+        {
+          "title": "Tracer-Cloud / opensre",
+          "source": "GitHub",
+          "url": "https://github.com/Tracer-Cloud/opensre"
+        },
+        {
+          "title": "toeverything / AFFiNE",
+          "source": "GitHub",
+          "url": "https://github.com/toeverything/AFFiNE"
+        },
+        {
+          "title": "zhouxiaoka / autoclip",
+          "source": "GitHub",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "title": "XiaoYouChR / Ghost-Downloader-3",
+          "source": "GitHub",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+        },
+        {
+          "title": "缺陷工程壓電異質介面結合超音波電場控制植入物感染",
           "source": "PubMed AI Medicine",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43041653/"
         },
         {
-          "title": "中低收入國家利用全民健保申報大數據強化癌症監測網絡：來自中國的大規模實踐啟示",
+          "title": "利用健保申報數據強化中低收入國家癌症監測體系",
           "source": "Nature Medicine News",
           "url": "https://www.nature.com/articles/s41591-026-04794-9"
+        },
+        {
+          "title": "世衛組織領導人遴選公開審查與公衛治理信任度建立",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02402-5/fulltext?rss=yes"
         }
       ]
     },
