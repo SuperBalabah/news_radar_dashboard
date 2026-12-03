@@ -1,6 +1,98 @@
 {
-  "last_updated": "2026-12-02T16:16:17.143568",
+  "last_updated": "2026-12-03T08:23:17.033663",
   "daily": [
+    {
+      "date": "2026-12-03",
+      "title": "新聞雷達 (2026-12-03)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-03-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "菲律賓前總統杜特蒂謀殺案正式開審：血腥掃毒倖存者揭露殘酷夢魘",
+          "source": "BBC World News",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DdG43b2txN0pJTmFqR1hQN2hYeTRaTGRaNmM3a2ViVFFsWl9xS2FmRVd4NnR0d2p6VE5sVHlKaGk2RmZpYy12Mmw4YW5HNndrUEctazZDTEI0MFE?oc=5"
+        },
+        {
+          "title": "奈及利亞街頭颳起「Mara」極速土狗舞狂潮：青年自創極速舞步在殘酷現實中跳出希望",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind"
+        },
+        {
+          "title": "民眾黨主席選舉登記截止僅黃國昌登記，確定同額競選",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZlZZM21FbndRUXZodDF4N2M0c19ZVS1YYm1aQXY5Z2hnWlZfZzVwc2dNczJEcDFBT2pVelc0T2JKcG9mVXRQdWprZGNKeDE5Y3ZCOXptQ1E3VTVNRFRr?oc=5"
+        },
+        {
+          "title": "地方大選後 8 席立委出缺，國民黨中常委擬提案徵召盧秀燕與韓國瑜參選補選",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzMVYyVERxajdITV9MYTJlN1dKNXA3Ynp5VXEwWnFmbWVCaU44TXhPNzgzYVNpdTk1NjlHQmxhYTRtQmoyTThLSFZZdGRKTy1CZDV3OFk4a3VfU3k1c1ZN?oc=5"
+        },
+        {
+          "title": "OpenAI 非營利組織坐擁 1,670 億美元資產，躍升全美最大規模慈善機構",
+          "source": "OpenAI News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN25PZGI1RmpkOURkRDlMc1Q4ejN1bnRIUTFzbHRoOW1aTWt0OER5UHlIUkl6V2FIeUhtcDdQNDM1bHJDc0dWUEFwTk1Fd25qNG80azR5YnpzZ01RalJkVHZNSlZ5ZnpfakFmOUUyZjYyb09UQTVrQ0poYTMyMmQ4Q2tib2ZzZGVUc3d2WA?oc=5"
+        },
+        {
+          "title": "Google 發表次世代多模態雙引擎：Gemini 4 Live 攜手即時翻譯功能震撼登場",
+          "source": "Google AI Blog",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVVPa3JYRFFia0hBcG1qUFBTS010eUZwTWkzU2llNFBHVGptdGxGZzdqWGc3MGpNU1ItUmxqNXJNSGFNLXU4azhwZW91V3lqMk5ZQWVsUjFadDgyTWNIRk5sd0lhU3RlbkRQbENGRWFWaEVmQ2RJYVBLbTlzZVRmY2xoakZLY3N0ZTZ2SXRDQUlRQ1IzOVNBcWVKTlY4OFhQWGRWLWp6LVFCcUdncTQw?oc=5"
+        },
+        {
+          "title": "用戶對 Claude 開炸彈玩笑觸發恐攻警報，Anthropic 跨國通報 FBI 引來南韓特警破門圍捕",
+          "source": "Anthropic News",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM2pPX2pkcjVfaXNSX0duLXVLU2pDZ2VQR1FJbmlxSEZSYjNfdjlOc255bUNPQjhnZlhPOC1qaVdNM2MzZTJTLXBhMFE1cjJPYjZvbFFvQnlseTloMlhZMnowYWZZNk84Ym1JR21RMWtUX2VjYVNXZ19jNkhQb1JvWm9OdVNhU1o4SnIyMmVkTlNxR2JFUXJXekJweXRlQkpNTUFIMU9HTjBreFFFTU9zcnZFWVdGNDg2X3hTWnN2Y21yUlczMDBmX0l5U2t2NV9OM3VidUJxb2xOR3ZYclJz?oc=5"
+        },
+        {
+          "title": "未公開前沿 AI 成功破解 150 年數學世紀難題，微軟 AI 執行長罕見示警能力失控風險",
+          "source": "Microsoft AI News",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQX2hjVXJ1Q1ZuemdzQXZ4SWtUNkJtQjRQMVdYOW1hRHZxeWhZTHZBQk9FV1h0dVhabUVCbHhSWmJDUmswZ1FUMXc0bWdHaXNtWXFrSFRYQ2UxZTM5bk96UEg4X2x5Tk1kVXFCNEFwRWNDZVlxM0Vxd1FheTlXYnpjS2dTZGpTbS1rSUQ3c2MtWVBwcXpYbmNyVWNOT3J1SHBhRl9Fa2VjT0FITjZLSEhpdkhmWmVlZlN4RXBDVG0tZFZVVGpTOFJpbHJrNVhmeFptVUlHWGlENFQtSC1RTnpOYzR4Y1BxUDR4ZGVTMmlnWmhvTXMzMS1WUW04MFo3Qk1yWkE?oc=5"
+        },
+        {
+          "title": "前 Google 大神 Jeff Dean 自立門戶，新創 Discovery Loop 狂攬 12 億美元種子輪融資",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        },
+        {
+          "title": "Cloudflare 開源專為 AI Agent 打造之輕量化瀏覽器引擎 Kitesurf",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "AWS 正式推出 AWS Context 服務：以企業共享圖譜補足 AI Agent 認知斷層",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "蘋果首款摺疊機 iPhone Duo 銷售強勁卻傳出災情，零售店面臨更換螢幕短缺",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+        },
+        {
+          "title": "聯合國接獲人權投訴案：示警 OpenAI 碳排放量恐於 2030 年飆破中型國家水準",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
+        },
+        {
+          "title": "臍帶血自然殺手細胞合併標靶藥物 Cetuximab 治療大腸直腸癌微量殘留病灶之第一期臨床試驗",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04727-6"
+        },
+        {
+          "title": "全美麻疹消除國地位宣告失守：公共衛生量能衰退引發可預防傳染病大反撲",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02401-3/fulltext?rss=yes"
+        },
+        {
+          "title": "美國亞裔女性肺癌流行病學調查：近八成確診者無抽菸史顛覆傳統風險認知",
+          "source": "JAMA",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qV2ZTZllOU3ZSOWVONE5fVE82c09jdXprbnVpS3hjTFFTOVMtTzNaS21Ua2RoMWt5a2Y2QXhQMDNMVjIxbEtLMEU5QTUxZkM5NkE?oc=5"
+        },
+        {
+          "title": "2027 年重塑全球醫療實踐的 11 項關鍵臨床試驗前瞻",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04791-y"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "title": "新聞雷達 (2026-12-02)",
