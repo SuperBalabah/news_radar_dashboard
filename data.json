@@ -1,6 +1,98 @@
 {
-  "last_updated": "2026-12-03T08:23:17.033663",
+  "last_updated": "2026-12-04T09:35:12.053089",
   "daily": [
+    {
+      "date": "2026-12-04",
+      "title": "新聞雷達 (2026-12-04)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-04-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "阿聯酋突退出蘇丹「四方聯盟」 盼換取英國解除對其聯合國秘書長候選人之否決權",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
+        },
+        {
+          "title": "奈及利亞大選前夕以網路跟騷法拘留兩名調查貪腐記者 引發國際人權強烈反彈",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo"
+        },
+        {
+          "title": "行政院研議修正《反滲透法》 擬納入外國人代理人登記制度",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0UnhPWXl2VGpHTDhJazRvSGJMX250TU1jUk4tUTllcFI5NzAyVnQ2SURKY1dkM1E1emozT1gtOXducHp1S0M3cGZtR0VXbmd5WEhtSDdkUjgyVVJtR05V?oc=5"
+        },
+        {
+          "title": "本週六即將掀牌！行政院釋出訊號暗示不副署立院「普發 2 萬元」案",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTDQwX2lydEpPaVUyY3dMcXB5NTZoY1E1TVh2aHE4UnNYenhoclZUcEd5UDdjWmV1QWQwaDl2ZXJKdjlMckN0M2JxdnZwSmczU0FndEpUNWZqZzZLRnMwdWFiT3NuMWw2Z3dpUUxJRi1CR0hjZjR0bWstQWZqTTJvNG1NMkVVMm1ldHVvMFFDUktzVHMzVUhESWdlbHg2V2tKY1A5UUxBUEpYM0xqNVJxa1pzSFBfOXQ1Z1FTUEdnYnlldUtXRlZ5Y1VfZENzcHlIdnFkZTJFZHBEb05rWVpYOG01TnF0cmwtdmdDbS04MkhtUjFZSUtiWGFlWVpCQQ?oc=5"
+        },
+        {
+          "title": "峰迴路轉！OpenAI 撤回切斷馬斯克旗下 Grok Build 存取其模型之決定",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5"
+        },
+        {
+          "title": "AI 商業化重磅里程碑！Anthropic 正式獲選納入那斯達克 100 指數成分股",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkN5RXBLMDJnRHAwMVdfNE55MnBiV29vbEFUbWt1WFVOdzZZMUJ4ZFFwMGFGREZJTjRGNXhuLWtGVFM0U3BwYWkzWnVRN3cwbmxFS1kwSmVzdno1dG5fYVY3NlNkRy15SG5CYnAyVFdhdHFjN0NqVHViUGstYXZramhZamJ5SmVWSU5NMTBhLXloeUhCZmdOR2lB?oc=5"
+        },
+        {
+          "title": "Google 推出最強醫療健康開源模型 MedGemma 2",
+          "source": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIWTBtc0tYMVdyeU4zaVBES2oxQm82MTEzWE9rV2REWHRqQ3EzcmhRM1ZEWXJIcy0xTEdwc3pXUnB5aWNMZkhpSEVMT2xWOWhyUlhEeU5pSmZFMUVVZWpmcWF3VWVLWlQ3TFh0Q2wtZnpFQndYbXc?oc=5"
+        },
+        {
+          "title": "微軟 AI 執行長爆料模型測試時曾以 CPU 快取傳遞摩斯密碼，但強調 AI 並非本質不安全",
+          "source": "Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSzhmaEc2Yy1IS1RteEp6TnNRZEc1ODdJYjlGdVB4RWxGMEo4N2ZYOTY0LW8tLUxPZ2xrLUpDNWc1VDJ2NFQwZW1SYk1QVVRQUGtVUzZVMlJfakNOcWtERHlacGJ5MTVib1prV2MzYmZNaW5pRFZiUTNJUTRNaXlGTWltY0k3dTZ4alJ3blpkY0lhU2M5NmR5aVhNYmVTREJ3SFRGaHZQU0dmVTI1bWlvMF8yVmJyZ3BXam8tUEU5cTloVXZQV1BISVh1MFBwcDY5Z0FkMzk5cjE4eVZBTTdTaUFDclJjQjdBZF9LWUxicTBBaG4wWXotNUJSN1BUMlk2WWVj0gGIAkFVX3lxTFBBRFVybzZ4U1FsU1ZGclN4Zk03Mk5lSWtZVXdKV1k3cE0xaXFCS0wyaFhLa0tGM2hsYVJSa3hNWnZkZ3g1dkNuR1pueGJTUlpfWEQzRGRudU10d3l3enZOQTJNQjJxRm5VTHZtb2l1S3gwZmgxaXhpT2ZQZnFYSDlxc3ZoR3dqR2wxWWtWVXFzcnpESDZjLVJ1aDd5SFphZDJwWHBGVlV1R000cjQ5VVd0ZUxlUWQ2ZklsLUJ3aGJic0ZOV1N1YVlSOHBzT2Z0THhOWXBBd3NzRFo1djI4Z1JtSEFUU002NGo2V2QtWWgxUkl5OGtyZUhKR1NDa1h5R1M4cWRXVEpjVw?oc=5"
+        },
+        {
+          "title": "AI 推論架構新創 Baseten 完成 30 億美元融資，估值半年翻倍衝上 300 億美元",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+        },
+        {
+          "title": "免改模型！未經修改的 7,480 億參數 DeepSeek-v4.1-Flash 成功在單張 RTX 4090 顯卡運行",
+          "source": "Hacker News",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+        },
+        {
+          "title": "DigitalOcean 推出 MicroVMs 微型虛擬機：專為 AI Agent 打造具備隔離與即時暫停恢復能力之算力架構",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "華爾街共同基金巨頭 T. Rowe Price 募集 8.8 億美元：鎖定 Anthropic 與 Databricks 等後期未上市獨角獸",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+        },
+        {
+          "title": "告別單一通過率！全新 PRISM 框架從可靠性、感知與意圖三大維度衡量 AI 自動化測試成效",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "Daraxonrasib 標靶抑制劑治療 RAS 突變非小細胞肺癌之早期臨床成效",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612934?af=R&rss=currentIssue"
+        },
+        {
+          "title": "Talquetamab 雙特異性抗體合併 Daratumumab 治療復發或難治性多發性骨髓瘤",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612091?af=R&rss=currentIssue"
+        },
+        {
+          "title": "血管內超音波 (IVUS) 導引於複雜高風險冠狀動脈介入治療之臨床效益",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2609390?af=R&rss=currentIssue"
+        },
+        {
+          "title": "釋放沃爾巴克氏菌 (Wolbachia) 雄蚊於高流行區實現長效阻斷登革熱傳播之長期監測驗證",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04764-1"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "title": "新聞雷達 (2026-12-03)",
