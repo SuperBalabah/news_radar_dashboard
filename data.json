@@ -1,6 +1,123 @@
 {
-  "last_updated": "2026-12-04T09:35:12.053089",
+  "last_updated": "2026-12-07T08:25:38.045581",
   "daily": [
+    {
+      "date": "2026-12-07",
+      "title": "新聞雷達 (2026-12-07)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-07-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "澤倫斯基接受專訪直指美方過度聚焦中東：對俄施壓明顯放軟不足",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yT0hCRWtIQ0V5LUJBTTNOSV8zZUY5X3FrRDFKWWRmYTJPVVdGOUZGV0xLREZDamtPWURqSndUVmVqY1NJUG4tNDBKeTdkbW9wdTBJVV9uLS16OUk?oc=5"
+        },
+        {
+          "title": "甘比亞迎來總統大選：歷史悠久且獨特的「彈珠投票」制度再次登場",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles"
+        },
+        {
+          "title": "美學者分析：川普任內台積電赴美投資不會削弱美對台半導體依賴",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SHByXy0xUWRXY1R2QkZzTFl0eEJVcXQxWUVTaUQyUko5eVplV09HTEJlR09tUlJzcmV6VzF5VWlMdnNtbG9KMUd3M3JfY0ptYW5rTFBFNGxXU0owaXFn?oc=5"
+        },
+        {
+          "title": "台中市長選舉多達 13 處投開票所同票！江啟臣籲徹查、何欣純點名盧秀燕說明",
+          "source": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92eHFGdTI5RThSQ3JxajlVckwzRDluUXdDVlRaTGtNTmlwaHdtTVp1SFVBamoxMHR4U2dIUnRQLXNiWFV6TGRIa3F0bFhfamRjRy000gFYQVVfeXFMT2lBTlRveUFVN0ZxODI2RW84emc2c05GQWZkVW9oaFZnZFo5b3RXWk5QZ3FudENaTzBQU1FiR2ZIRUVmR19ycGZZX05sdzU2NkI3QkpfZ252SQ?oc=5"
+        },
+        {
+          "title": "OpenAI 攜手 Salesforce 深度整合：將企業工作流程全面引入 ChatGPT 與 dots",
+          "source": "OpenAI News",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR2FaTHd2QkRXLVRNWTV6MGRXNjQyY0ZCU19oVXNaOERtMThDRVpGZzNvam9KVmRMclIxbm9XYmFYRW4zRUlCY01vMEFmRVJLeGdMdEtTNkFwY2hOaFV0eUd5NkdUOTNCeXp0TTFSaw?oc=5"
+        },
+        {
+          "title": "阿里巴巴 Qwen4 會計能力打平 Claude Sonnet 5.5，推論成本僅其 1/167",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZFRmZ2w3NVpyNTJFejMzRWhBVjhXc1F2c0JvVnFEMm1aUGhodDRKQzUtNk5oVXloeHppWTFsc2ltWXhUWXdGZ3dHaVlfYl9HRlZtQTVrVmhHRTdKUGNZQzIxUUJxUmwwdWlXUkdJWWdSdFUyWmZKMDltMzJ5cUwySEhzc3hGdzZFTHBfMklJYVVqRE0zNkdnNGlySVJ1SXpj?oc=5"
+        },
+        {
+          "title": "Google 發布 Gemini API「對話中途動態指令」功能：實現即時行為控制與提示詞精準熱插拔",
+          "source": "Google AI Blog",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmNUM0VoZXBMZTAxT2tycjJkZmM1c29YRGVkTkFCemJUWTJXalNxNFh0aDFHZ2o5c09RZHc1ZFp4TF9OLVpPQzBaVWZsLUdCMnhVT0FnWEd3NjFzNVBORHVZTTFKTkU1LWZCVHlEcGxjUWdwS0pfYU90Rk11aXVHUURlMkZZVEotbzV5bDctWEh5a2VkOHZXbDBmelJZVUd3Wk1FMw?oc=5"
+        },
+        {
+          "title": "微軟 AI 執行長 Suleyman 示警自主 Agent 失控風險：印證其三年前之預測",
+          "source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPUU1PeVJiVzlBd1M3YUx3OFpKS3BQSGk0Q2hrclFyZ2FVU3JkMnp2LUoza1R2Yk9LTHpxSHZxblFJM0t6Q2Njc3dQYTJVWENQc1dsWVVlY0tjYUtTNHpVQ01MN0FMY3pkamdNVTZGZDBvTFZOWnBvZlZjb183QUpicFI2ZndYMHRzM19fRlhra3pMSzdNdlNkcDkzUUxMNk1FLVI4MnBnZXA2R193d0N0WjNNUUlWVkV2S0NPNVJVbl81VmE2QklDMzhBMEkyVko5anpFRWtKWTBDckdzQnZYdzRQem5PMk9pblZoSjVIdk1lR1d4cWpHMWxoT01MME5ZTVJnbGJuSjZRTGRVZXp5YUk3cS1VT2wyYmxnVlpUZEFza2JuRVNOUnBkZE9QYmNSSzF3UHFpekw5aFZCRzgxYkVweWM0OV9UdEZJM0JWcmJBVTRxZFHSAdsCQVVfeXFMTVRpSWh6c2tvS3cydmV0LVVTc0E0VGFkLS1FaGdpVkRfajRocjBMZFNOZC10LWtDd2xnckZzU2phTE9PUEhvc3ZUcG9sMlRFUkN3WXlRSV9QV0VqR0ZzRmMyY09NekVoa0F5ck85NmN3MmNjaGRSd2QyeHhKYklOTGlWdl9pOHZQdUF5cExGbkpCQnVjczRTZ0lHaEVXdURKcG5GZUJxanhoRTVBNzhhT1BWSDRjNDVMdkdwNldDMkJoVVl5bGtMNFdOX1N5blNRUUJ4V2dqd2FHbW40OFVpUVNDTTJhS1dXVEdhVkJRZ2lzTmt1VlYtODczUndISHAwTjRKQUFnS19ORjVNMUtKZFgyOVY1QTRuNTJlWFpEVjFTVHZuOWlPZ0szanpkcFhPTHhTN1J0dW1QZTJoU2dNekJWMFdRVmlhczF0V2REbmhMYWl3b1RSUG5LQjg?oc=5"
+        },
+        {
+          "title": "Vibe-coding 新創 Anything 估值破億美元僅一年即宣告關閉 AI App 生成工具",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        },
+        {
+          "title": "串流平台 Tidal 大動作下架 2,900 萬首 AI 歌曲，打造反「AI 垃圾音樂」避風港",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+        },
+        {
+          "title": "AWS 推出 Greenlight 預覽版：以形式化驗證機制為 AI Agent 制定與強制執行安全策略",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "突破資料耗盡瓶頸！arXiv 前沿論文提出 LLM「零資料在線自我進化」新架構",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VczNfcjUwQ25JZlFMQkk1UDd4N1lFT1ZmMnhnWFVoTTVNTVRSUVJ5ZmI4LWxxbzV4dVU1YnZuel9NMHQ5RVJj?oc=5"
+        },
+        {
+          "title": "CircleCI 擴大智慧測試架構：在 AI 寫碼時代大幅砍半 CI/CD 成本與加速交付",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "Niko1221 / Strata",
+          "source": "GitHub",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "title": "unslothai / unsloth",
+          "source": "GitHub",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "title": "jundot / omlx",
+          "source": "GitHub",
+          "url": "https://github.com/jundot/omlx"
+        },
+        {
+          "title": "BitterSecurity / Decepticon",
+          "source": "GitHub",
+          "url": "https://github.com/BitterSecurity/Decepticon"
+        },
+        {
+          "title": "Infisical / infisical",
+          "source": "GitHub",
+          "url": "https://github.com/Infisical/infisical"
+        },
+        {
+          "title": "CAR-T 活體細胞療法潛在併發症：Cilta-cel 治療後誘發小腸結腸炎之長期風險",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04769-w"
+        },
+        {
+          "title": "終結晚期愛滋病可預防死亡：逾 31 萬名患者大型回顧示警重度免疫抑制危害",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02310-X/fulltext?rss=yes"
+        },
+        {
+          "title": "癌症全方位疼痛管理指引：平衡類鴉片藥物療效與多模式介入策略",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMra2514107?af=R&rss=currentIssue"
+        },
+        {
+          "title": "阻力訓練改善心理健康：大型統合分析證實重訓能顯著緩解憂鬱症狀",
+          "source": "JAMA",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhZWdCOHRmSWRvSnNJUjVWZzNNTlFUWk9pUXJFbGpDVVRvLTF4UlhnZDF5MzN6QTdwSkw0NEJXMVBRcU1GQ2JhWjZ0TGxjNk1hVkZuaHdrWUJqb1UxblBOLXZFdzNfUlZQRlE?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "title": "新聞雷達 (2026-12-04)",
