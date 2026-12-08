@@ -1,6 +1,128 @@
 {
-  "last_updated": "2026-12-07T08:35:43.929183",
+  "last_updated": "2026-12-08T08:10:14.685751",
   "daily": [
+    {
+      "date": "2026-12-08",
+      "title": "新聞雷達 (2026-12-08)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-08-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "加迪・艾森科特準備好籌組以色列下一屆政府：政局接下來如何演變？",
+          "source": "BBC World News",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZbVEwRzhESV9QWlEyREQ4NnFsVnBOZmRtUExsc0loLTl1NlRjb0RCWEdYWmlYZjhpSTYxZU5mLV9pLWNWajREOXdPUjd4SEl4ZnY0anFOTWw?oc=5"
+        },
+        {
+          "title": "川普「感恩節關稅」最新進展：目前已知的關鍵細節",
+          "source": "BBC World News",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGMV9pX2wtQlgyRXdWcjFGbEQ5aFZfb3l3V1BlYVJ5S0JSa2V1UFlXQVdId2pBTFNFNDJfNWFmZjNIejY1TDlFM01wSXM4Mkxkc2FmSE91VXM?oc=5"
+        },
+        {
+          "title": "人事總處：116 年軍公教通案調薪 4%，職位愈基層調幅愈高",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tTUlGYzVCRC03eEZscjZ5SEdLRFVfWXF6WmFPREZrbUlveHRYZ1RtV29SMnhkS1BjbFNlVGtUbHVMVUpzNHJXellxX3Ezd3ZaX1MxSU5URkFDeUJaTHJr?oc=5"
+        },
+        {
+          "title": "勞工紓困貸款 12 月 18 日起開辦，每人最高可貸 10 萬元",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MWENqdTYwanZ0anV0Sl9hUTBQMkU3cWdGWkExU0RYYlREeTZ3ci1mWkx5VTNHVTlpRV9SNlcyb1lSQnFUbzVSdWlnLV9FUVJRZVE0Y1ZVVkwybVNLeEZJ?oc=5"
+        },
+        {
+          "title": "輝達、OpenAI 與微軟聯手成立聯盟，推動 AI Agent 跨平台互通性",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+        },
+        {
+          "title": "《哈利波特》出版商獲 Anthropic 支付 720 萬英鎊版權和解金",
+          "source": "The Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNkUtZ2hsSDdJLWNXYmM1VGtBa05xbGF2aFZfOXJJSHVlNU1ZSXBIX0R3YlI2ODZxTHJ1d3VCekpKQ216UEJMeEYtQ2NzaVhQdUdjWlRhOEZPZ2hoYkllWFVfQjNWQkFTdmdha3dyWFNnbGxCYXZwMHRNb1BVSXVsdFdJejZ1M0k5NGlMYnFKaDFkOHpPOUExcGxGTkJ6WjRyV3hMQ0dTUG95bWMtSzAxSjFFVVI5a3JlR3RubHYyejZYb2dJUGdHcXVkYnQyUQ?oc=5"
+        },
+        {
+          "title": "紐約市公立學校全面關閉 Google 搜尋 AI 功能：「我們正在表態」",
+          "source": "The City Reporter",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVV84b2prYzBnQWc1SzlhVWNWVDFrWVhLYzBPVFhQellhdWhPUU1oVk45U250YVI2UlpmT2IzcTg2OVl6bE8tN0tJaXB4TU5weGt0U1psTXBPMWVVTkdXSzBsMVFXVXQ5N3FzZUVld2hEVkpUNm8za3plWVdjR3M1bUlVU2VwYTZFX1RwVXRlTERUSHpVNVAweVY4Rk5RSVJDV0FtV2xramFvWDgt?oc=5"
+        },
+        {
+          "title": "微軟 AI 執行長 Mustafa Suleyman 坦言：微軟刻意讓 AI 發展步調落後於 OpenAI 與 Anthropic",
+          "source": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZV9aN2oxUWVlb0V5cFhnX1FDMDF3eU9lcDU5LVAweXNnOG5tMjRQOXdDQjBXLURfam9hNlR0V0RQaXBoMjRjT3pQT19JRWtJbVZrZXRBWUNUcV9SNXNINnJHal9sLU1pU3ZmLUlXTHUzYTlTa0U5U1NONnJheEtUZS1iSzZrSnNEYzJZS0ItUEVkeGk2VzhvYjN4SHZrNmZM?oc=5"
+        },
+        {
+          "title": "輝達遭爆與北京監管機構達成秘密協議，助中國 AI 實驗室迎頭趕上",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        },
+        {
+          "title": "OpenAI 打造基於 LLM 的 ChatGPT 廣告系統，年化營收規模衝上 10 億美元",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "潛伏 21 年的 Linux 核心漏洞曝光：透過特製 IPv6 封包即可繞過防火牆",
+          "source": "Hacker News",
+          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+        },
+        {
+          "title": "AWS 重新推出 Amplify 全端平台：整合 Postgres 與 Agent 驅動部署",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "NASA 公布羅曼太空望遠鏡首批影像，開啟天文學全新紀元",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/"
+        },
+        {
+          "title": "tt-a1i / archify",
+          "source": "GitHub",
+          "url": "https://github.com/tt-a1i/archify"
+        },
+        {
+          "title": "jackwener / OpenCLI",
+          "source": "GitHub",
+          "url": "https://github.com/jackwener/OpenCLI"
+        },
+        {
+          "title": "thesysdev / openui",
+          "source": "GitHub",
+          "url": "https://github.com/thesysdev/openui"
+        },
+        {
+          "title": "magnitudedev / magnitude",
+          "source": "GitHub",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "title": "RinDig / icm-architect",
+          "source": "GitHub",
+          "url": "https://github.com/RinDig/icm-architect"
+        },
+        {
+          "title": "內耳毛細胞標靶 AAV 基因療法治療 DFNB9 先天性耳聾之單臂臨床試驗",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04763-2"
+        },
+        {
+          "title": "急性感染與長期健康問題的共通機轉及醫療體系整合需求",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04779-8"
+        },
+        {
+          "title": "新型結核病疫苗臨床進展與落地推廣挑戰",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02446-3/fulltext?rss=yes"
+        },
+        {
+          "title": "透過臉部照片進行健康辨識的基礎 AI 模型「FAHR-Face」開發與驗證",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42897078/"
+        },
+        {
+          "title": "英國第四次全國性態度與生活型態調查（Natsal-4）：性與生殖健康的世代轉變",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02353-6/fulltext?rss=yes"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "title": "新聞雷達 (2026-12-07)",
