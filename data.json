@@ -1,6 +1,118 @@
 {
-  "last_updated": "2026-12-08T08:10:14.685751",
+  "last_updated": "2026-12-09T09:37:26.612361",
   "daily": [
+    {
+      "date": "2026-12-09",
+      "title": "新聞雷達 (2026-12-09)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-09-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "破紀錄聖嬰現象推升全球氣溫再創新高",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5abkFWdTh1RVFYZGV0TUlyWXBycTFFR0U5Nnl0THVqUUxfeHF4QjZxekltTEg5N3YxRVN1cnZ2NGpfdThwTGZmVEJPdVRFdUNyQTBDU0J4U0lXUE0?oc=5"
+        },
+        {
+          "title": "「我的目標是去沙烏地阿拉伯」：戰火重燃下受困葉門的東非移民",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen"
+        },
+        {
+          "title": "11 月消費者物價指數（CPI）年增 2.53%，連續 7 個月高於通膨警戒線",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVSml4TkhBRHVrcEdOMjRhanB4TU04YUdxbnFsbi15MzVrZ09DSTFZX1lGMFMyaWczdmtjeHg0RFNqY0phbWEyN1NQTHBrQ1lmY2I3Zy1DaDRjZnlXNHc?oc=5"
+        },
+        {
+          "title": "國安基金強調全力維持台股穩定，沒有縮手情形",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByRHp0eGw1a3VTY0xYOHBuYWNLWHEtZnl4WVlpLTB6Qm83UTVLU3dKbnlxeF8zcFpoSHR4aXpSVTJ2aHVSRzQzbnhDaS1iTXlyTWRWTFo5MXlDMEl1cGc?oc=5"
+        },
+        {
+          "title": "Google 推出「Nano Banana 3」，為 Gemini 帶來全新圖像生成與精準控制體驗",
+          "source": "Google AI Blog",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzBUWnZQV0JzZW8xT3l0MTVaNW9jU2pRU09oZWxVLTBoLTJobEVTZW5jXzRabHQwWmZ5WUJHWUFoU2NfcEY2QjZkb1VWZ0tvRk5IcHhacUdJS2tBbmJHMkg5S0RqOE5heGxTXy04a3RDRmJRT0Rlb2VocGVGWnVKX0l0S1lmR1JHOHhj?oc=5"
+        },
+        {
+          "title": "前 OpenAI 營運長 Brad Lightcap 傳正洽談新創融資，估值上看 13 億美元",
+          "source": "OpenAI News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQl9UMjg3a09PR1lybEFYSjJCVE5UTFFPOW5mMDBQdVRDMnQwTlpWQzc5cVhBazgxLUNMOHhBZEFEYWRUYjJENlNmOGd1N05iOVJXUFYxbHRQbW5aRm5YOW5sNlZYRUhCY1JPdnRiRkc2NnNKY1pLa3FEZWVnY1kyS2xDd3hGZFJCU0Z6YlVEMUp6aGV6d0YzSmo3X19jcFNVV2JNSmQzMDdXX3k2RnFKc3JDSjZ2YW01c0N1b1JKWFJLUQ?oc=5"
+        },
+        {
+          "title": "Anthropic 限制旗下 Claude AI 模型不得用於破解加密技術",
+          "source": "Anthropic News",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5"
+        },
+        {
+          "title": "微軟總裁示警 AI 正「滑出人類控制」，呼籲比照嚴格安全法規進行監管",
+          "source": "Microsoft AI News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5"
+        },
+        {
+          "title": "Google DeepMind 推出 Gemini Decisions API：免生成文字即可毫秒級判斷多模態輸入",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "Google 延攬前蘋果設計師主導 AI 圖像介面革新，並發表 Nano Banana 3",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
+        },
+        {
+          "title": "機器人數據新創 Mecka 兩個月內再募 1.26 億美元，估值衝上 14 億美元",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+        },
+        {
+          "title": "OpenAI 打造 AI 驅動的「效能工廠」，以 Codex 代理自動排查並修復 ChatGPT 效能退化",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "NVIDIA 發表 Nemotron 3.5 Embed 與 Rerank：開源多模態與多語言檢索模型",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZMW92UEg2aHRtUVY1SjFyalVfSV81Q1FIaEhhdlQ5THNYVEEtYkkzNzAyWHk5MFNYQktSeU9zaUlIYkJ1V2Rr?oc=5"
+        },
+        {
+          "title": "ChromeDevTools / chrome-devtools-mcp",
+          "source": "GitHub",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "title": "ruvnet / ruflo",
+          "source": "GitHub",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "title": "jesdga95 / basalt",
+          "source": "GitHub",
+          "url": "https://github.com/jesdga95/basalt"
+        },
+        {
+          "title": "rohitg00 / ai-engineering-from-scratch",
+          "source": "GitHub",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+        },
+        {
+          "title": "高風險 HR+/HER2− 早期乳癌術前合併治療：RIBOLARIS 第二期臨床試驗",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04804-w"
+        },
+        {
+          "title": "AI 時代下的健康與衰老「缺陷累積」探討",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43132086/"
+        },
+        {
+          "title": "多發性骨髓瘤的臨床治療決策討論",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2613249?af=R&rss=currentIssue"
+        },
+        {
+          "title": "巴西國家臨床研究計畫：開啟當地臨床研究新篇章",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04788-7"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "title": "新聞雷達 (2026-12-08)",
