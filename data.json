@@ -1,6 +1,123 @@
 {
-  "last_updated": "2026-12-09T09:37:26.612361",
+  "last_updated": "2026-12-10T08:09:38.012952",
   "daily": [
+    {
+      "date": "2026-12-10",
+      "title": "新聞雷達 (2026-12-10)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-10-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "美國政府若關門，五角大廈擬撤離駐歐美軍並暫停援烏",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wNkNFR0tCOHE4SV9tS0xRaTFaZTJFbkszdUQtVG9OSzBPNWkxVmR3c04yNm5zTjFVZG10ZzRxOGduQ3JpVF92ZXNMbndtWGVYM1dRd1FLUjJaMk0?oc=5"
+        },
+        {
+          "title": "蘇丹前總理示警：別讓蘇丹淪為比索馬利亞更慘的失敗國家",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees"
+        },
+        {
+          "title": "對南非重啟晶片制裁？經濟部長：不願晶片武器化、需跨部會討論",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PbGstRjBSWWlmd3g0QTlpZnJzOVJSSjJwQkRfNTFQbnVVRkFXeTA2ekgwbm1KcGNMdklZcXdzbTF3SVlDQU0xazE2c2t1cUZwZ1Z6R2h3blBReHlvalE?oc=5"
+        },
+        {
+          "title": "輝達補交延遲季報盤後漲逾 2%，黃仁勳基本年薪砍至 1 美元",
+          "source": "Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPSTBXekJZOVNwNGUwLWhUWktOdXpCd1pTcWx6R1l5Yk1rRHdHYjRTSUlsOXdnVHdRVjhFZHJ5S1l2UXFCcGFqR2ZUX192eWpVQ1lYd1JUVXluZVVKQTNrZ3RCN3J4ZTN1Umg4NUNLWjNlekZIOUhlYVo3aHluS1p0U3hvMUFESXRJT0ZiMU5VTnREQlRQbzcxLVMyRW8wem8tQ1Z2bTlCYzRHYkhzUWdZQ0trUXJpdm9GRE5SUlZuUVU3Z3FqMVAtR211MGRqT3I1dXVrVEJCVGNCZVAwdUVjdjRyUnQ3cEJWcy00SzhTVnZDSmtvZnBEM3J5MV9RMkZXZERwbVpQeGJNSW05Tng1U3ZaMmNWQzFGa0RncDJsYUE4enRCdW9tUjR1UlRqWk5VM0l1c3VrYnZEWHlOeVVwRHRxcEVrdURFYlNYTjdXdFZYZWpfQ1BzZFB0WmlxcXJ2blhxQnc5cFpOMGZycTlTT0pPUUZTWnJPbnFXSXJvbWQ?oc=5"
+        },
+        {
+          "title": "廉價中國模型掀起轉移潮，OpenAI 與 Anthropic 面臨威脅",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5"
+        },
+        {
+          "title": "OpenAI 宣布強化 ChatGPT 干預機制，防堵校園槍擊等潛在危害",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5"
+        },
+        {
+          "title": "Nscale 暫停為 Anthropic 興建大型資料中心",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5"
+        },
+        {
+          "title": "Google 全面向全球企業推出 Gemini Agent",
+          "source": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQXlYYXpFbXhLaTVFNHczSlBocjdCdmViNkVzWU5ld0ZUcHE1UFY3V1kydFBTaFRpY1ZLODZsRV9TUHdaeDhqYkVRWWtFWS16LVQ1TmJUMjhSMEs1Y0d0eWVsMEVWNnNURm9uQ0F0Vld3aTJSVGhvU041bC1rN2Y2N0l3Tm1xaVkyclE?oc=5"
+        },
+        {
+          "title": "PayPal 打造企業級 MCP 閘道器，串聯近 200 個伺服器與超過 3,300 項工具",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "Hugging Face 推出 Container Repos，直接在 Hub 上與模型並排託管 OCI 容器映像檔",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "機器人 AI 新創 World Mechanics 募資 3,000 萬美元，專注拆解生成式 AI 如何理解物理世界",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+        },
+        {
+          "title": "前 X 產品長成立信任基礎設施新創 Foil，協助企業分辨好機器人與惡意機器人",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+        },
+        {
+          "title": "HashiCorp 證實 HCP Terraform 遭遇未經授權存取並發布資安更新",
+          "source": "Hacker News",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+        },
+        {
+          "title": "hindsightai / hindsight",
+          "source": "GitHub",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "title": "mksglu / context-mode",
+          "source": "GitHub",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "title": "langbot-app / LangBot",
+          "source": "GitHub",
+          "url": "https://github.com/langbot-app/LangBot"
+        },
+        {
+          "title": "ethanplusai / sellbird",
+          "source": "GitHub",
+          "url": "https://github.com/ethanplusai/sellbird"
+        },
+        {
+          "title": "PurpleDoubleD / locally-uncensored",
+          "source": "GitHub",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "title": "推理型大型語言模型協助罕見疾病診斷之隨機對照試驗",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04765-0"
+        },
+        {
+          "title": "晚間腸胃排氣量高峰時段實證研究",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OcGFLVl9QQ1dvTDVYaUc3VFhtOTJQYnlzQktVdUVjeXB3NnZRSWtyN3FYNjU1cm1pdmNJMG1ubFRKS3VHSG5xN2Ytd1dvSWdoaFE?oc=5"
+        },
+        {
+          "title": "《渥太華憲章》與全球健康促進策略的當代意義",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02443-8/fulltext?rss=yes"
+        },
+        {
+          "title": "印度偏鄉公共衛生服務投資不足與醫療可近性困境",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02416-5/fulltext?rss=yes"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "title": "新聞雷達 (2026-12-09)",
