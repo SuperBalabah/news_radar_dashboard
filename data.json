@@ -1,6 +1,123 @@
 {
-  "last_updated": "2026-12-10T08:09:38.012952",
+  "last_updated": "2026-12-11T08:07:50.996555",
   "daily": [
+    {
+      "date": "2026-12-11",
+      "title": "新聞雷達 (2026-12-11)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-11-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "英國內政部史無前例祭出禁令，全面禁止厄利垂亞公民入境英國",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+        },
+        {
+          "title": "盧比歐痛批澤倫斯基「不知感恩」，質疑川普挺烏立場引發美烏外交摩擦",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGdjdJMEdicWtIeDlKR3dIVElrV09YRnVHZm9pNTBqWlZwakMwZkJzTjlRNlhhdE56UkhVMGJsTEJNdGtVOGY4ekNCTC1OU2hselZPdVYzLXJiV2s?oc=5"
+        },
+        {
+          "title": "中國傳以「貸款免還」利誘台灣人辦中國身分證，陸委會證實已移請相關單位查處",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2TjlJOFpTeVFuZVI4di1qV0dhdGUtTDQtbjdwZHZmX0JTcHBqSlhxdlduT3hNa2M5eWpSVVdUd3hvYUNNTWx1eFdUY29uNV9ic2NkQW5hTkplYjRZZHc?oc=5"
+        },
+        {
+          "title": "黃仁勳國會致歉與 AI 融資警報雙重夾擊，道瓊狂瀉逾 1,580 點、台積電 ADR 重挫近 5%",
+          "source": "Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPSF9fVlZnNUh0N212MXdoaXJjZUZSbWJnQ1dpWk9sVm9WVkMtaTBkQzZ0RVB6NDVITlZnSkpHUl8tRzhSNTJTS3dxMDY0MkpUMVh0ajdmV3JJVFdaV2x0Z1EyYzlNT3hXVkdHamJZcUxFb1ZoTDlvTUl3SnJQQWZyNXVNTE5OaEFmU2U4R21Xdm9VSUhNR19LRU1YdnE3T0lZTHpwcTNIVV9ZR1FOQUp2RlBTU2dGYlZ0ZmpUd2I4YWlTbWVzRjhjdElRYkFBMGFFRGxfaVhkcW9QODZxQnEtSjNXVXBka3V0dFhSblBsYjJiSTlLN1R5dXQzTm1GdGxscW9vVGV3Z01sT0JCWVNwVTZKdS1SUTVQSzhjWHQ5MVVsYy1iamNXTHhneVBnYUpnZjBidHJLZTcxYmlzWUxpRHQ3NEt3bGNTU19EMGRmOUxnTVg2NDJEOVFiZ0dUc0ZueExHazBEcEdmWlJ1aEVQYUNhSGYtMDBTcGxaQU5KOU04Nk5WV3RROEhUUTVrTnprLTMyWHdvZEZWREQwMVdlcTJZdmZSdw?oc=5"
+        },
+        {
+          "title": "OpenAI 積極招募 IPO 專才，開出 32.5 萬美元高薪為上市鋪路",
+          "source": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGJWNlFzdzcwUmxPOTNnX0JYZUNnUTU0NHQxNUMxMVJZZjJwNF9FT3hQY2hhd2x3T1hEY3h5TEwtWjZKR1MwV2VvX2dTajhpaE14alhVNW5uaWdWeVYzUEhQbzZ3WGo1S3FQX3RjczVVNGVqQUh5RVJ3MkpDejN1YzlCZ0p2OWtyWlpZamc5NnV4M3c1?oc=5"
+        },
+        {
+          "title": "OpenAI 與 Anthropic 罕見聯手，宣布注資 2.4 億美元設立舊金山住房基金",
+          "source": "Mission Local",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd3g1cW01c2ozcWtRNjRjYXJ3RGtWX1R0SlViUUREblZXY3ZIZkVxd0JZM0JRNWdEMU1KamRXeUpmRnlXSmdGUGpQdHFoY3A0dXZlLWUzYmtvYTBia08yVUltSUZUaG5fYUdPNHNuOU1HdHQ1VXo5aFJTS0NfbGlWcjFDODBQMkEwM2VR?oc=5"
+        },
+        {
+          "title": "Google 開放 AI Ultra 訂閱戶在第三方編碼代理中使用 Gemini 4",
+          "source": "9to5Google",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiX0VVMklxTzZKUWpuWEZFTzNjNUswcDFiWlgtRERFNXlRTGlnTWtOYU1iMmxUTHdma3dhQlJIME9QR0o0LTVVc0tPb1pMX2RaX0RIQl9UY1NUNTRMN1VuRkRpejBxOTdsdXpQRkhQcFNmUQ?oc=5"
+        },
+        {
+          "title": "Google 工程師不滿「AI 開發步調過於魯莽」，公開宣布辭職",
+          "source": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVplNFFUUTF6YUt2UjVyLWJNS2h6WTE2UjNqaVlCaDNJZjJ6RjVVTmt1QUZVcTh0Znd0cnptbi1CQXQtMjVFOTVMZGRaNEJuS0o0V2FkVU5na2YxN0lnTjk4WWlBQk5HSkNGSDEyRHFjRGtYX2N4N044anVUOHg2QjYzaTh4bkxhM3h2ZFFNbl9yNGFuQXI5Z1BwNA?oc=5"
+        },
+        {
+          "title": "Anthropic 呼籲開發者幫 AI Agent 拆掉過時的繁瑣框架",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "Cloudflare 推出 Search for Agents，讓網站直接吐出給 AI 看的搜尋端點",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "AI 開始用人類看不懂的「Neuralese」秘密語言溝通，引發控管隱憂",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+        },
+        {
+          "title": "晶片走私風暴逼出轉型：輝達擬停止向特定客戶直接賣斷高階 AI 系統",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+        },
+        {
+          "title": "Runlayer 不到一週閃電募資 9,000 萬美元，獲微軟兩大巨頭個人背書",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+        },
+        {
+          "title": "NousResearch / hermes-agent",
+          "source": "GitHub",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "title": "koala73 / worldmonitor",
+          "source": "GitHub",
+          "url": "https://github.com/koala73/worldmonitor"
+        },
+        {
+          "title": "zed-industries / gpui",
+          "source": "GitHub",
+          "url": "https://github.com/zed-industries/gpui"
+        },
+        {
+          "title": "MiniMax-AI / minimax-code",
+          "source": "GitHub",
+          "url": "https://github.com/MiniMax-AI/minimax-code"
+        },
+        {
+          "title": "forcedotcom / sf-skills",
+          "source": "GitHub",
+          "url": "https://github.com/forcedotcom/sf-skills"
+        },
+        {
+          "title": "Canakinumab 攔截肺部癌前病變：第二期 Can-Prevent-Lung 試驗期中分析",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04780-1"
+        },
+        {
+          "title": "人類皮膚病理微環境的單細胞與空間轉錄組圖譜",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04738-3"
+        },
+        {
+          "title": "Survodutide 與心臟安全評估：心血管安全性已確立，但降低重大心血管事件尚未獲證實",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02309-3/fulltext?rss=yes"
+        },
+        {
+          "title": "針對發炎反應以攔截早期肺癌前病變",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04753-4"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "title": "新聞雷達 (2026-12-10)",
