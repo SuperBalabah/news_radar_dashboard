@@ -1,6 +1,128 @@
 {
-  "last_updated": "2026-12-11T08:07:50.996555",
+  "last_updated": "2026-12-12T16:20:08.613474",
   "daily": [
+    {
+      "date": "2026-12-12",
+      "title": "新聞雷達 (2026-12-12)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-12-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "烏克蘭戰損壓力下，普丁年度電話連線問答仍表現輕鬆",
+          "source": "BBC World News",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLS1BuckttdFY3alFEdEFhYXdCUV9GVHRRcWxqYzZ1UmtKb04tN2RzQ3l0OTNVbnhJWjBWYVFNMGpZZ3dCWlBWcWVRNVZJbVd1VzF0UkxKZ21waHM?oc=5"
+        },
+        {
+          "title": "英國大臣痛批蘇丹內戰「將飢餓武器化」是對人性的冒犯",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
+        },
+        {
+          "title": "先進半導體需求暢旺，竹科 2027 年營業額挑戰 2.95 兆元",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCWmU1WWVQUVBpZVJ2dDBxSEdsVDFkMnlqcDBpWTVGcm91VE5QcXAxRmNoZVRUbkYzd1pFXzJuM0N6WjBKWlkwcmV3MW9YYzExZjdfcE1lQTB3dEpfeGc?oc=5"
+        },
+        {
+          "title": "政院拍板防治仇恨言論納人權行動計畫，最晚 2028 年完成研議",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oLU9IV0pKNXliT1J0WV9LTUc2QmhMN1lLYk5Pby10dXhoMHkybVFROGlLQlh4cHpuUjNrSG5zamdCeExqYkE4Y3EwOHRiOFJIMUkyZm8zTHZGSVIzWWpB?oc=5"
+        },
+        {
+          "title": "OpenAI 產品營收目標落後 42%，財務表現引發市場關注",
+          "source": "OpenAI News / Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5"
+        },
+        {
+          "title": "OpenAI 在中國大陸設立首家子公司",
+          "source": "OpenAI News / Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5"
+        },
+        {
+          "title": "Anthropic 暫停部分 AI 研發工作，警告技術災難性風險升高",
+          "source": "Anthropic News / The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5"
+        },
+        {
+          "title": "Google 發表新款智慧眼鏡，把 AI 直接放進日常穿戴視野",
+          "source": "Google AI News / Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPam4xekgxTVJ1TjhjYzExZ2FYb09fUXFQekxUMTNOcTZFV3I2ZVJFUUtNYnVPSHRSc1VJZ3RsSV9LYWZmakZCeGhnQ3dVVjlxVWM0SXZ5WFFrRDlzbEJBRGhTbndoazJOWEZjWUtEZ0MwRldmVnNoUGtKbFdQdlo5NW9NRVlXYXZFOGtTTUpTY2tqdGNtNG5LSkM2TWQ5QnowUnpkRG9YMllpRmR1OEV3?oc=5"
+        },
+        {
+          "title": "OpenAI 推出新一代模型 GPT-6.3 Astra",
+          "source": "Hacker News",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "title": "受到 SpaceX 啟發的熱泵新創 Karman 募資 3.2 億美元，搶攻資料中心散熱商機",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        },
+        {
+          "title": "GitLab 19.6 強化代理式開發，導入更嚴格的 AI 治理與自動化資安防護",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "研究揭露企業工作流中 15 款前沿與開源語言模型的「隱性指令覆寫」問題",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DWnVETHl0bXRQWjQ3SDJZQzJqUG5vVDJnUk9sVDFtbDU1ZFlTMW16WUFFNU13VFI5dXRBZmE3Y1dYblRwYTY4?oc=5"
+        },
+        {
+          "title": "Zoox 共同創辦人推新創 Hyprlabs，打造可變形外送機器人並挑戰免外送費模式",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+        },
+        {
+          "title": "cloudflare / security-audit-skill",
+          "source": "GitHub",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        },
+        {
+          "title": "DietrichGebert / ponytail",
+          "source": "GitHub",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        },
+        {
+          "title": "weave-os / router",
+          "source": "GitHub",
+          "url": "https://github.com/weave-os/router"
+        },
+        {
+          "title": "MervinPraison / PraisonAI",
+          "source": "GitHub",
+          "url": "https://github.com/MervinPraison/PraisonAI"
+        },
+        {
+          "title": "xtool-org / xtool",
+          "source": "GitHub",
+          "url": "https://github.com/xtool-org/xtool"
+        },
+        {
+          "title": "monarchE 第三期乳癌試驗的多體學分析：評估 Abemaciclib 輔助治療效益",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04841-5"
+        },
+        {
+          "title": "高負擔地區接觸者之近端照護血液檢測：預測結核病發病的準確度與臨床效用",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04766-z"
+        },
+        {
+          "title": "癌症疫苗的臨床推進：個人化新抗原 mRNA 疫苗的潛力與挑戰",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04827-3"
+        },
+        {
+          "title": "VERVE-102 體內鹼基編輯 PCSK9 基因以治療高膽固醇血症",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612946?af=R&rss=currentIssue"
+        },
+        {
+          "title": "女孩初經提早趨勢：哈佛 7 萬人研究顯示 11 歲前初經比例近乎翻倍",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UZ195OTRpTF92aEFmV2NYcEVNSmJlb0QzMHNXT0dsQzVyUGJZQ3o2STNNQndRNWhham5iQ2R6VVVVVURxRUFXTg?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "title": "新聞雷達 (2026-12-11)",
