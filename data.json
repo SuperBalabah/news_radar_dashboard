@@ -1,6 +1,123 @@
 {
-  "last_updated": "2026-12-12T16:20:08.613474",
+  "last_updated": "2026-12-14T08:16:50.180382",
   "daily": [
+    {
+      "date": "2026-12-14",
+      "title": "新聞雷達 (2026-12-14)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-14-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "烏俄雙雙表態支持川普推動的耶誕與新年停火協議",
+          "source": "BBC World News",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZWgwY2pwUWlkd0dkWldmajNjSGE0OGFNT2IxdHZvMDU1a21OZHlfRU5iWDZUclJYdjlsQVpjcVY3d3h0a1ZJeHliNGY0M1p6SjRDcHRITGhKaVk?oc=5"
+        },
+        {
+          "title": "衛報獨家：阿聯酋遭控企圖霸凌聯合國調查員，掩蓋蘇丹武器走私關聯",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+        },
+        {
+          "title": "何欣純首波台中小內閣名單將揭曉，傳張廖萬堅出任副市長",
+          "source": "三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQSGtyZUVBX0NXZU01VGJqTks1NFpCSm80QU8xMjB2M0tqSGpxejZIYTdfWUx6S3JQRWc5c3pucHpDSXdXbEYyadIBTEFVX3lxTE9uSm1yLW1xM3pVeXc4cGhCQ3QzWVlxN2FybGFuQW83a2s1ZlhWdzV5Q3J3YzBIQm5ncjhtRmR6dFp1WVUydEtfeWxSMkc?oc=5"
+        },
+        {
+          "title": "OpenAI 傳出延後硬體計畫，2026 年不會如期發表首款 AI 硬體裝置",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5"
+        },
+        {
+          "title": "AI 數學證明大戰開打，OpenAI 公開質疑 Anthropic 的研究宣稱",
+          "source": "Scientific American",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5"
+        },
+        {
+          "title": "Anthropic 大規模調查：用戶最擔心過度依賴 AI 會「忘記怎麼獨立思考」",
+          "source": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnFXUEM1OHZBYkk5NV9FSGlxQUtkNzlFeW9QNVRhV3ByOXlvYS1GOVgydXZ3cVZzM2k0ZklGOEg2Nk5EYkhobUt4WGNzZjZEZXJjSVhpYVR3NFI5aWV5alNJYmZMRndPM2NvN05aa19Qem02M0pzQ3l6dTRKLXFTR1F0UU9FS2R5TU5NaC1pVlUyM0xScVJtNTFJWUUxUVdpVlpyaw?oc=5"
+        },
+        {
+          "title": "Google 擴大 Gemini 連結應用生態，讓用戶把更多待辦事項交給 AI 代辦",
+          "source": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IdGh6V244NmI1MkpfdEk1c2FJR2tJd3RRM0hQang5VkpLeV9WSGJnTi0ybjhEdWZlRlRKZTRZelg2VHJDWmlKNmpjOE5ibVhtRjRyd0M2akVZZFk3cllEYXQ3dDc3WkxXcFFRWVc3Z0d4YjdXYWNDMEstZV9XQQ?oc=5"
+        },
+        {
+          "title": "2027 年迎來 iPhone 二十週年，蘋果傳將一口氣推出智慧眼鏡與多款新 iPhone",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+        },
+        {
+          "title": "Anthropic 調查近 50 萬名 Claude 用戶：大家最想要的是「AI 安全性」",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "title": "DuckLabs 推出 DuckDB Scales 擴充套件，讓 DuckDB 支援跨多節點分散式查詢",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "Gravity Linux 正式發布，為蘋果 M4 Mac 帶來支援 Vulkan 1.4 的 Linux 系統",
+          "source": "Hacker News",
+          "url": "https://gravitylinux.org/blog/m4-release/"
+        },
+        {
+          "title": "ArXiv 最新基準測試 ORGWorld：檢驗 AI Agent 在真實公司環境當「協作同事」的實力",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tTWdtSFJiZTdrQmU5OVFWNGtLWUV2SFlwcGtGZ19kRDM1MVJWM1BpSV9qa0xaMlotUTJYcjM0Z1AxaE9waUI4?oc=5"
+        },
+        {
+          "title": "KeygraphHQ / shannon",
+          "source": "GitHub",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        },
+        {
+          "title": "shiyu-coder / Kronos",
+          "source": "GitHub",
+          "url": "https://github.com/shiyu-coder/Kronos"
+        },
+        {
+          "title": "AlexsJones / llmfit",
+          "source": "GitHub",
+          "url": "https://github.com/AlexsJones/llmfit"
+        },
+        {
+          "title": "antoniaci / blackbird",
+          "source": "GitHub",
+          "url": "https://github.com/antoniaci/blackbird"
+        },
+        {
+          "title": "abhinavxd / libredesk",
+          "source": "GitHub",
+          "url": "https://github.com/abhinavxd/libredesk"
+        },
+        {
+          "title": "Novocure 腫瘤電場治療胰腺癌之第三期臨床研究",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORVJneGFpbGdjWF9qODlDNV9fQ3ZURG50TW5rTHdJM1NEWW1kUDNGVzdqdmxKcm9mVGFRajhsSkNPUk82WDREOUhaVndSS21RUG8xRS1TdEJnZFRKSFFnN2YxOEYza3NmN1BQMlhNSVdQMWgyU1RBa3RhMTRjek1kMlVTaWRrbHlRVU5iaXlmR2Y3d0R3SmZqOTNjT2NWX2kxSGpiY01PanlLQVAwY0VwdA?oc=5"
+        },
+        {
+          "title": "每日使用手機超過 4 小時與嚴重背痛風險關聯",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORVJneGFpbGdjWF9qODlDNV9fQ3ZURG50TW5rTHdJM1NEWW1kUDNGVzdqdmxKcm9mVGFRajhsSkNPUk82WDREOUhaVndSS21RUG8xRS1TdEJnZFRKSFFnN2YxOEYza3NmN1BQMlhNSVdQMWgyU1RBa3RhMTRjek1kMlVTaWRrbHlRVU5iaXlmR2Y3d0R3SmZqOTNjT2NWX2kxSGpiY01PanlLQVAwY0VwdA?oc=5"
+        },
+        {
+          "title": "STEMI 患者的功能性冠狀動脈攝影評估",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2613283?af=R&rss=currentIssue"
+        },
+        {
+          "title": "CAR-T 細胞治療後 IEC-HS 的早期臨床表現",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2613590?af=R&rss=currentIssue"
+        },
+        {
+          "title": "人工智慧應用於自殺防治：潛力、風險與臨床實務意涵",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42862709/"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "title": "新聞雷達 (2026-12-12)",
