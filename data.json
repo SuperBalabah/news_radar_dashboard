@@ -1,6 +1,123 @@
 {
-  "last_updated": "2026-12-15T08:41:17.740292",
+  "last_updated": "2026-12-16T08:53:57.488175",
   "daily": [
+    {
+      "date": "2026-12-16",
+      "title": "新聞雷達 (2026-12-16)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-16-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "澤倫斯基警告英國：俄羅斯「恨你們」",
+          "source": "BBC World News",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wZHp1ekVfV2x6UkVzcXV1WlRtM09YY2xHQjhfZjEyQUNzMC1qMHI1NEdMYWpXNFYyaFBZbXNVOUkxc29peXU0NnR2Y1JXaEtRa05USHlCX0g1VFU?oc=5"
+        },
+        {
+          "title": "剛果民主共和國性暴力事件激增，醫界指受害者求助無門",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
+        },
+        {
+          "title": "勞動部發布指引：企業用 AI 若業務未變不得直接資遣",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BcGJaLS14ei00TXRtRzh1ZGtPb3ZMbEdCdkpqb3FTdG8zWDNWSmFhR1h1YkhaRkdkUUVDN0VUQTVwZ3NDOUVuVEpVaGlaLWtlZnJJQVRIalRvaFU2aklj?oc=5"
+        },
+        {
+          "title": "教召 116 年起改為 1 年 1 次，選員方式與交通補助一次看",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPdGRvRVVQbC0xLXZhY0VTV3c4ci1Dd3ZoZUpscl9yTllmVjNPMTdKa1ZGQ01NRFRPSE1PcUoyMlpYdmpaZlFBNjZsUkxsNTN5Q1IwcnV0aW81dWlJMlJr?oc=5"
+        },
+        {
+          "title": "OpenAI 高層赴華府遊說，推動成立全新聯邦機構監管 AI",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw?oc=5"
+        },
+        {
+          "title": "Google 發表音樂生成模型 Lyria 4，主打 AI 共同製作體驗",
+          "source": "Google AI Blog",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5"
+        },
+        {
+          "title": "紐約時報與 Google 簽署擴大版 AI 內容授權協議",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NWcGV4Sl8xLXhXb2Q1WVhHTU9HMHZLZ0FTWDRMWVpVcld6MEFSdjZ2dnZFbTdGdnZsWTJ0NlZxX3Z0amUxc25kLXU5XzBEMmdTcjNOZ1AxN21TMWdsNzBXWm5tNUxtMlZDVFlMVjJGZURPQUJCd3BpQXB0VjVtR2pmV2lVQ3EwMm5KbUNFSVB5RzlRbFphQ2daeUQwamRVY0kwRFVwVDFrVkxTaksw?oc=5"
+        },
+        {
+          "title": "微軟 AI Copilot 每週活躍用戶突破 8,000 萬人",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5"
+        },
+        {
+          "title": "輝達推出首款開源權重決策模型，正面迎戰 Jev",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+        },
+        {
+          "title": "OpenAI 安全審計夥伴 Goodfire 募資 2 億美元，估值衝上 21 億美元",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+        },
+        {
+          "title": "保險巨頭 Allstate 坦承大規模系統當機源於 AI 驅動的網路攻擊",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+        },
+        {
+          "title": "Science Corp. 研發結合「活體腦細胞」的腦機介面植體，瞄準帕金森氏症",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
+        },
+        {
+          "title": "AWS 預覽 Aurora PostgreSQL 與 S3 Tables 整合，支援 Apache Iceberg 自動複製",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "obra / superpowers",
+          "source": "GitHub",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "title": "mattpocock / skills",
+          "source": "GitHub",
+          "url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "title": "danieldaeschle / rusty-teams",
+          "source": "GitHub",
+          "url": "https://github.com/danieldaeschle/rusty-teams"
+        },
+        {
+          "title": "openai / plugins",
+          "source": "GitHub",
+          "url": "https://github.com/openai/plugins"
+        },
+        {
+          "title": "PD-L1 Blueprint AI 演算法與 IASLC Blueprint 2B 期共識之驗證",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186730/"
+        },
+        {
+          "title": "不孕相關心理諮商與韓國備孕女性使用 AI 諮商之意願",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43191783/"
+        },
+        {
+          "title": "藍尿布症候群、吸收性高鈣尿症與 ACE2 基因變異",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2602781?af=R&rss=currentIssue"
+        },
+        {
+          "title": "冠狀動脈繞道手術（CABG）臨床綜述",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMra2516382?af=R&rss=currentIssue"
+        },
+        {
+          "title": "落磯山斑點熱長期遭忽視的防治困境",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02508-0/fulltext?rss=yes"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "title": "新聞雷達 (2026-12-15)",
