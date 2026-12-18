@@ -1,6 +1,128 @@
 {
-  "last_updated": "2026-12-16T08:53:57.488175",
+  "last_updated": "2026-12-18T08:04:49.498081",
   "daily": [
+    {
+      "date": "2026-12-18",
+      "title": "新聞雷達 (2026-12-18)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-18-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "埃及與川普和平委員會達成協議，將為加薩訓練全新文職警察部隊",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+        },
+        {
+          "title": "美國特使庫許納與魏科夫出席俄烏戰爭以來最大規模換囚行動",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6STNoT2NEYnNNV1Z3OHlRb19CLUk0NWVySjBqUy1jR1gwNlRtYlJlZnJhTTRUYzk1V09sYUlBSG5PX09zcWExcHlrVzJQUFd2bzZ4UGVqcWNCcGs?oc=5"
+        },
+        {
+          "title": "美國國會通過《豪豬法案》加速對台軍售流程，將送交川普簽署",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaUFVybnd2T3JrNHZORXpOa0UwMklLQU92QjlxS0VDb1IwUUZ6anpJMXZvUENLbUVXZjhrcGMyNHAwMTZCbDdJZ2I0WE5OdHBURFp6QVh5U2hIcERVcmc4?oc=5"
+        },
+        {
+          "title": "鴻佰員工傳竊取輝達晶片，鴻海聲明違法零容忍並已解僱涉案人員",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tRGUyUW1iRlJDcDRhVFZkQUdzRk9wcHF2eVY2SWtWSEVIRzlBM0pvYWRqMEFFZE9KZG5ZVVItTjRTa1ZTNGZvcWQ0TVN3LWNfWFBvU1BzSXloVmtPcGc?oc=5"
+        },
+        {
+          "title": "獨家：OpenAI 尋求額外信用貸款遭銀行團阻力",
+          "source": "OpenAI News / Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5"
+        },
+        {
+          "title": "Anthropic 釋出大量由 AI 生成的生物學研究假說",
+          "source": "Anthropic News / The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5"
+        },
+        {
+          "title": "Google 同意支付 10 億美元和解金，並允許學生在無 AI 模式下進行線上搜尋",
+          "source": "Google AI News / The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5"
+        },
+        {
+          "title": "微軟與亞馬遜加入川普的自願性 AI 安全公約",
+          "source": "Microsoft AI News / CNBC",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5"
+        },
+        {
+          "title": "Mistral 發表新一代輕量級模型 Mistral 5 Nano 與 Flash",
+          "source": "Hacker News",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "title": "GitHub 推出開源 Agent Host Protocol，實現跨裝置接續 AI 代理工作階段",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "美國國會低調通過法案，禁止中國汽車在美銷售至少 15 年",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"
+        },
+        {
+          "title": "特斯拉 Cybercab 在德州擴大營運期間發生單車自撞事故",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+        },
+        {
+          "title": "開源身分驗證系統 Keycloak 爆出驗證繞過與帳號接管漏洞",
+          "source": "Hacker News",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+        },
+        {
+          "title": "shanraisshan / claude-code-best-practice",
+          "source": "GitHub",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        },
+        {
+          "title": "google-gemini / gemini-skills",
+          "source": "GitHub",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        },
+        {
+          "title": "commaai / openpilot",
+          "source": "GitHub",
+          "url": "https://github.com/commaai/openpilot"
+        },
+        {
+          "title": "aquasecurity / trivy",
+          "source": "GitHub",
+          "url": "https://github.com/aquasecurity/trivy"
+        },
+        {
+          "title": "Zaneris / passenger",
+          "source": "GitHub",
+          "url": "https://github.com/Zaneris/passenger"
+        },
+        {
+          "title": "Sevabertinib 與 HER2 突變非小細胞肺癌的後天抗藥性",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue"
+        },
+        {
+          "title": "Finerenone 用於無糖尿病之慢性腎臟病患",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612076?af=R&rss=currentIssue"
+        },
+        {
+          "title": "Blinatumomab 用於兒童急性淋巴性白血病",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2613618?af=R&rss=currentIssue"
+        },
+        {
+          "title": "薩伊伊波拉病毒疫苗隨機試驗的五年追蹤結果",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2609139?af=R&rss=currentIssue"
+        },
+        {
+          "title": "減重期間保留肌肉量：肥胖藥物治療的新時代？",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02585-7/fulltext?rss=yes"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "title": "新聞雷達 (2026-12-16)",
