@@ -1,6 +1,128 @@
 {
-  "last_updated": "2026-12-18T08:04:49.498081",
+  "last_updated": "2026-12-19T15:06:26.971105",
   "daily": [
+    {
+      "date": "2026-12-19",
+      "title": "新聞雷達 (2026-12-19)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-19-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "聯合國示警：遭美國遣返至赤道幾內亞的厄利垂亞男子恐被送回母國",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+        },
+        {
+          "title": "烏干達總統之子呼籲廢除嚴苛反同性戀法案",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
+        },
+        {
+          "title": "立院通過總預算普發 1 萬先予動支案，白投反對、綠全數棄權",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZNnBKZE83cWtxaUNMZFRwa0tlVTFrV3l5ZG9YaGNLQTNIRkpMT29jVEpBSTBlQWZVM2ZOWWd5N1hBWHhkVlNWYTlpc2M4WnQ5LWw2UXYzX1ZNUDVUeUZN?oc=5"
+        },
+        {
+          "title": "蔣萬安公布第一波小內閣人事，延攬綠、白營人才並向新北借將",
+          "source": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WMVhMejZXY1hsQU0tdmpZTXdveTRvM1ZYallMb3VXOGF6QVl4eWRIRng4a3FCRTBlZkFDbHBMOEFMT3VjaEFUN0pKOGQxaUtIckdR0gFYQVVfeXFMTTkxanBPeE5MNDNkbWhoVXVtcWJWZzBYYVdqTFcyelNnZ2ZvRHRKcDRxQlFnZXFjR0QwZFo5UmwxRXV4b1l4azltSEJ0UkdnWWR2X3gwSzY5Ng?oc=5"
+        },
+        {
+          "title": "ChatGPT 嫌 Markdown 不夠用、HTML 又太慢，OpenAI 乾脆自己打造智慧 UI 編譯器",
+          "source": "The New Stack",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BMFZaeEpFUVowRmliWGZBaG1DY3VEcUxoQUxCVDRuTzVvQkdZeDJFYU1lbzhmWmpmV1JkWVN6VEVWRGo3a2dlZmNybDhWMVZEc0RSekZmQUtYUlBUVHBxMjh2RnAzUQ?oc=5"
+        },
+        {
+          "title": "Anthropic 股價與關鍵時刻：下週一正式納入那斯達克 100 指數",
+          "source": "Investopedia",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3lTZ21KT0dteGZuTlh0bFlfdUg4bFh6RXh4RDdPWUcyNHd5S0JOMlZVMnlGNlZQdkx2NHBNRTRIUGdUd1ZWMWE2YkJQUy1JaTZSM29BeHU3akxkck9hZ1BlR2MySWJwRWJybXhDeHBOSXBTbkVyUXhfQVVjUVlTR2NVYVUwdjZnejdaMS1Bak8wZDJ4UTltMDA5bEhVVUhfUHkweDVHdWxBUTBpR1ZOLVNVYlpkTGM?oc=5"
+        },
+        {
+          "title": "Google 發表 Gemini Helium：專為高負載任務打造的極速 AI 模型",
+          "source": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5"
+        },
+        {
+          "title": "OpenAI 坦言：自家研究人員往往也說不清 AI 工具在關鍵選擇上究竟做了什麼決定",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5"
+        },
+        {
+          "title": "資安主管集體焦慮：AI 驅動的網路攻擊暴增讓防線快撐不住",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+        },
+        {
+          "title": "美國擬強制為 AI 晶片加裝「遠端死機開關」，資安專家與輝達都反對",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
+        },
+        {
+          "title": "當軟體成為系統使用者：AI 代理上線最難的不是「驗明正身」，而是「權限控管」",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "實測揭露：42% 網站就算你按了「全部拒絕」，照樣偷載入追蹤器",
+          "source": "Hacker News",
+          "url": "https://opendingo.com/research/2026-11-popular-websites"
+        },
+        {
+          "title": "通訊軟體 Signal 安全性獲「機器碼層級」形式化驗證",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAxZGhUS1B2Tk1vaGtCZWhiUERUSVg5b1hDbFNoNjN5NUZwM21rNFFweUFIZER4NzFieHhwaVBnQjlWd1ZvSXRj?oc=5"
+        },
+        {
+          "title": "Leonxlnx / cinetic",
+          "source": "GitHub",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "title": "fastrepl / anarlog",
+          "source": "GitHub",
+          "url": "https://github.com/fastrepl/anarlog"
+        },
+        {
+          "title": "unitycatalog / unitycatalog",
+          "source": "GitHub",
+          "url": "https://github.com/unitycatalog/unitycatalog"
+        },
+        {
+          "title": "vllm-project / vllm-ascend",
+          "source": "GitHub",
+          "url": "https://github.com/vllm-project/vllm-ascend"
+        },
+        {
+          "title": "NVIDIA / physicsnemo",
+          "source": "GitHub",
+          "url": "https://github.com/NVIDIA/physicsnemo"
+        },
+        {
+          "title": "肥胖成人每週一次 Survodutide 治療",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612296?af=R&rss=currentIssue"
+        },
+        {
+          "title": "生醫研究中的細胞檢測技術：從傳統方法到 AI 驅動高內涵分析",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43061281/"
+        },
+        {
+          "title": "視覺人工智慧在醫療表現評估中的演變",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173054/"
+        },
+        {
+          "title": "GPT-4 輔助改善醫師病患照護任務表現之隨機對照試驗（作者勘誤）",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04848-y"
+        },
+        {
+          "title": "肝轉移透過巨噬細胞介導的 T 細胞清除抑制免疫療法療效（作者勘誤）",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04847-z"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "新聞雷達 (2026-12-18)",
