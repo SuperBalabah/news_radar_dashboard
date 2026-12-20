@@ -1,6 +1,118 @@
 {
-  "last_updated": "2026-12-19T15:06:26.971105",
+  "last_updated": "2026-12-20T14:00:07.720666",
   "daily": [
+    {
+      "date": "2026-12-20",
+      "title": "新聞雷達 (2026-12-20)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-20-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "微軟示警：人類在 AI 安全問題上正「靠借來的時間度日」",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5"
+        },
+        {
+          "title": "英國外交官敦促聯合國盡速公布阿聯酋涉入蘇丹內戰報告",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+        },
+        {
+          "title": "美國新增 47 實體出口管制黑名單，台灣 10 家企業與 2 名個人入列",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90aDRsclcxdFlfOXF0QjlHQXBIc0pBbm1sSkZmbWtBOWlOcmQxN0ZwUzY5VGtnSmRac0VqQVhsOVdKNnVkaHpuZm9GSG5UNzVVYkd5UUdHTDF0TkhPQkE?oc=5"
+        },
+        {
+          "title": "國泰世華爆資安危機！用戶無操作卻連收驗證碼與境外 IP 登入通知，智能阿發緊急暫停",
+          "source": "Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQSGY2YVN5WXctM1RkMFZTaWw4eU5Hc05yWUhOX1pCOEpqT0Y1Q2ZTN3BOR0N6UWRFU0NJcVJibjA0azE0WEliS2RHd2RBSkp6WFZadlhuZ0E3Q08zZGktR0VlYy1SZGNwS2NNdTVUZGZCbDJ3SkV2cW5jaUpiMk1fZmJfNEpCdk1kYko2RGt4MV8wX1EzX0Zxd0JxZnJESC1IVE90LXBnTzJUU3ZyaXN1cV8zTTFrYlFTc2pDVWtZYWhyMDhiT3JyRUdqM0s0VV8wREZNRXlxejhtUVBRWG9YaWlvVlBwMnVKWmY4a2ZLY1BpOEsyWmRzMmtNcHJhcjV4WVhtbWVJUnJJWVdqdzJ3V3pzWElIeWprWTJKU053ZVhwUU9wcElLbjN2blRkTGNzaHhPNzhzTmstVlJvLVRqUVlhcDJIOVBtbjVDZ3JJZW50c0xJaUlUaDg5S000dWl2Z0xFRjYyeG9xOE53VGZsUHpZaHM4Qnl2VEFSWG5Hbm5hRUV4M1A3OXhoYTAtamFKOGR0Q0l4VE9seEN2RWtNLWgxWWFFR3lnV1E2UG9kSnd1TDVXZnN4OVBZM0FFcHRUOVNMdWNqdFNqUHNKQ25pblBjRExDbDUwTVZZQ0JROFZ6Vms?oc=5"
+        },
+        {
+          "title": "OpenAI 宣稱成功證明數學界「貝爾奇和斯溫納頓-戴爾秩猜想」",
+          "source": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTczREpMaW0zUEFYQ0FDQm5YMmFrQUZLWHM2aUdkV2hPVnBuS1BreWptaDdodjJrbHBaY1NEYmZvazNwVmF6MDBZM2lHdEFPWl9pZVpkT193bUlTRkxDYW5XRHBHaG8tZmJOQURYT1RnYlJKVGRZSEc0WS1aM3J0MHJHYm1NcmVFdVJBVDdUbTN3TVQ1aER2V0NKMURManM?oc=5"
+        },
+        {
+          "title": "Google 發表專為生物醫學打造的「EmbeddingGemma」模型",
+          "source": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzhzNnByd3BkSFkxTVB5clp3TnNtbENEV1RkenJSQzdEZHFLekpPYThFVWRNUXpOMjIyNkpaZUNwZGRtbGtyOFFJbE1RT1JNckN1YjZ0V1VqTDBESk9ZVXN6YWFWa2dKZjhXWHBtWkJCQVZkdV9ZMld6UElDOFVtUFFqb00?oc=5"
+        },
+        {
+          "title": "Anthropic 為 Claude 新增「快速寫作」與「即時翻譯」功能",
+          "source": "Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEVDM3hhMDFHMkp0N3lJcDc0NVhmOHByQV9vd3dSRm1WR0JGNDI0NVBnNlppTm1UY2dkeGljYmJjc3RNWm1adlktdUZkLWtBSjlScUhQVEdIbGd6MjVtSmtRbUNvWklhUjVUeE9zaGdFUmZ5OVZCbzRSRXNaUkx2bGdfcG9EdDVva2M3VWFPT1JlVlVs?oc=5"
+        },
+        {
+          "title": "微軟忠實員工也選擇自願離職方案？外媒揭露內部轉型下的真實心聲",
+          "source": "GeekWire",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHc4M1I5M1pQb1YxeDRBOTZVcVE5dFYya2hYTFBneUVMZ293LWdxeG1CVWdZVHJkVm5OREV3eGNYVEpfUkprOGhzNS1TMFQ4NGJ2NjJCdUdBMFFud1RJSWEyVU4xcGNkSmdHd0xycmprNlJlY3RfZEJtbjNmU1A2UEpkV2lWdEFKM2s0V0pGVVVtSGgza1JKRmpKM19ZNk54T3hNWDNxSWVRRTBSWEt0NQ?oc=5"
+        },
+        {
+          "title": "美國 FAA 吹哨者揭露：AI 系統倉促上線反讓航管員陷入混亂與挫折",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        },
+        {
+          "title": "多國邊境管制資料外洩風暴擴大：受影響旅客至今未獲隱私風險通知",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
+        },
+        {
+          "title": "DeepSeek v4.1 1214 Flash 無審查版現身推論平台，跑出每秒 812 tokens 極速",
+          "source": "Hacker News",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+        },
+        {
+          "title": "AMD Venice SoC 架構深度解析：拆解次世代晶片的資料傳輸通道設計",
+          "source": "Hacker News",
+          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+        },
+        {
+          "title": "阿里雲團隊提出 Qwen-SVG：用純程式碼統一生成視覺、語言與音訊",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2SFpJdmlRVHpsN0d4ZG1Xdy1wTElHSGdCMlJvYjJHWENJdFNVRERlLTh0YzNxMGRVcDUzcE9UQkF3ckFzM0tJ?oc=5"
+        },
+        {
+          "title": "google / GNM",
+          "source": "GitHub",
+          "url": "https://github.com/google/GNM"
+        },
+        {
+          "title": "sickn33 / agentic-awesome-skills",
+          "source": "GitHub",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "title": "antirez / ds4",
+          "source": "GitHub",
+          "url": "https://github.com/antirez/ds4"
+        },
+        {
+          "title": "0x4m4 / hexstrike-ai",
+          "source": "GitHub",
+          "url": "https://github.com/0x4m4/hexstrike-ai"
+        },
+        {
+          "title": "HiveForensics-AI / knolo-core",
+          "source": "GitHub",
+          "url": "https://github.com/HiveForensics-AI/knolo-core"
+        },
+        {
+          "title": "終止對女性的暴力：聚焦於男孩與男性的早期介入與預防",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02405-0/fulltext?rss=yes"
+        },
+        {
+          "title": "東京全民健康覆蓋高層會議與全球衛生政策進展",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02577-8/fulltext?rss=yes"
+        },
+        {
+          "title": "火災煙霧暴露對免疫系統影響之作者勘誤",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04840-6"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "title": "新聞雷達 (2026-12-19)",
