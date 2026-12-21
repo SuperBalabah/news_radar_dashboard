@@ -1,6 +1,113 @@
 {
-  "last_updated": "2026-12-20T14:00:07.720666",
+  "last_updated": "2026-12-21T08:04:23.980820",
   "daily": [
+    {
+      "date": "2026-12-21",
+      "title": "新聞雷達 (2026-12-21)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-21-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "澤倫斯基反擊川普：稱烏克蘭不想達成和平協議根本是「無稽之談」",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnM2VMUDBGQUFDQVQxZ3ZrRWJBTmYySzNMN2JzRVJLclQxLU1IamR3R0k3WFV1eG50VGpRQ1NWbnJMV1doNVdnMXMtZWhqcFJFY09yb0UxTXNLUGM?oc=5"
+        },
+        {
+          "title": "肯亞原住民奧吉克族控訴科學家「掠奪」：大象自我醫療研究未經同意便發表",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
+        },
+        {
+          "title": "中國出現 MERS 死亡病例，疾管署提升新疆旅遊疫情警示",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZ3JMVzJfUmdib01ZNmkyelVIVkJOLWw4TjYxanlVb1JPVzBpYUdjOVhDVmtOaHcyMW5nbHhpX2t4azNITHZWOXNQMXBJU1p3SWdDWnVqX0p5MmdqeTBR?oc=5"
+        },
+        {
+          "title": "台灣移工與長照議題吵翻：外籍看護月薪 2 萬元引勞資對立，網質疑「為引進中國移工鋪路？」",
+          "source": "自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NGVQTUluTVhicEZIMTBNbmpKcjQ1My1vd0pWVFBXM082a1FrekhqNm9iZmRLVGdnYmFpU3BSQ180UmtRQVpzMkRHWU5uSzM4OWVqR2dJZzVPSFVSZFJz0gFkQVVfeXFMTTVuOHNvYVBqMTZ6SXJEeHVmUXRReWtRcm00b1RMelFCaGd2T18zTl8zY2trbTRIYl9GNkZrSGZrdlFnS1Rnd2tNUGNHLWNoS005aFAwcFRNY0YxQ1R4c0lsZnRSZA?oc=5"
+        },
+        {
+          "title": "Anthropic 全面封殺：禁止他人使用 Claude 來預訓練新的 AI 模型",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5"
+        },
+        {
+          "title": "Google 公布 2026 年度回顧：聚焦「代理時代」的研究突破",
+          "source": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5"
+        },
+        {
+          "title": "Google AI 智慧紅綠燈專案已覆蓋西雅圖 44 個路口，每年替駕駛省下 8.6 萬小時",
+          "source": "GeekWire",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMWJhcV9yZXU4Vm1GbmowWWZxZ3phc09nLTU1VHpGYTg0TE1Ydzl0eWNwaG5tbk9jLW4zWTczNDlzVENiWnlFZVE2amlCOHNwMU9qVmE0eDg5S3pCMURzVFliWkd2bHNCQ1B5MUtmSDJ6bWVNcjhiUjBXcE8zT2JhYjJFY3l3Mm93NEFmTEw0MmtzLUJrSTVMRkxNMnU3WkFhRTNTZHJLVnRfbTduR2VVTFdKaGhLWU5sODJBT3I1aVJHS2ZzYmtPYTM2VQ?oc=5"
+        },
+        {
+          "title": "微軟加速強化防禦部署，全力防堵「AI 輔助駭客攻擊」",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN2JMOVAyUUREaklYSmZaZVZfWFVRU0NLU2w2Vy13Q2FCWVNrOUdDME0wZ1JqTXBzVUNLMTQtcHVMQ0t3VGJHMG8xdjVsR3JFVG55UHR1SlVmTnZwS0lwWEROWVFXcTJNa2tzVEpJTlNVbTluOFdJZ3dWSEhXb0dESFFZVHFUV3V4UnVwTXZWSkJpYW0zR0lyYU90V3RWbUFuWnFZ?oc=5"
+        },
+        {
+          "title": "GitHub Copilot Fusion 透過多模型與動態推理調度大幅降低代理式寫碼成本",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "OpenAI 於 QCon AI NY 2026 分享「軟體工廠」轉型：研發瓶頸已從寫碼轉向需求與審查",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "資安研究員揭露竟能即時讀取所有人的 Gemini 聊天標題",
+          "source": "Hacker News",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        },
+        {
+          "title": "美國參議院通過新一輪晶片出口管制法案",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "title": "ArXiv 發表 Agent Arena：以大規模隨機對照試驗評估 AI 代理表現",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9IbzF4UUpWZzQ2WWVObktyYWRPcE9oTEt4RFF0WXRYR3A5b2N5VWh6QzlLSjA0NHNhZDZ4eUdqck1PRF9KWjNN?oc=5"
+        },
+        {
+          "title": "ag-ui-protocol / ag-ui",
+          "source": "GitHub",
+          "url": "https://github.com/ag-ui-protocol/ag-ui"
+        },
+        {
+          "title": "1jehuang / jcode",
+          "source": "GitHub",
+          "url": "https://github.com/1jehuang/jcode"
+        },
+        {
+          "title": "debpalash / VoiceStudio",
+          "source": "GitHub",
+          "url": "https://github.com/debpalash/VoiceStudio"
+        },
+        {
+          "title": "immich-app / immich",
+          "source": "GitHub",
+          "url": "https://github.com/immich-app/immich"
+        },
+        {
+          "title": "胰臟癌年輕化與確診前 3 年警訊研究",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9hMDRQaFhEQ2VOWVlSQjMzTW80WllhaW1CbmlvWjdMdkp4N0lKbl9JXzZkQ1FJS096cmx3NkRrQl9TMGVSQ0E?oc=5"
+        },
+        {
+          "title": "飽食後仍想吃零食的背後成因研究",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbklOcHdCMWE5Nlg3TTNjZkF5N0hHTlBoeG5JNDBDNy1WZEFRbVRBSTBWaVc2TUFmWFBYSzFHLWhUYTNfTk90RnExVDJ1aUJpU3FkUzZ6M1Jsc0hMNjhuSzhxZUxVUDBpdDg1dzEwc0tScHdoNHJ4MTMzVHc5VG94SllIVHVUallZakU4Q1hXdUZZQQ?oc=5"
+        },
+        {
+          "title": "年輕族群血壓控制與高血壓預防",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORVJneGFpbGdjWF9qODlDNV9fQ3ZURG50TW5rTHdJM1NEWW1kUDNGVzdqdmxKcm9mVGFRajhsSkNPUk82WDREOUhaVndSS21RUG8xRS1TdEJnZFRKSFFnN2YxOEYza3NmN1BQMlhNSVdQMWgyU1RBa3RhMTRjek1kMlVTaWRrbHlRVU5iaXlmR2Y3d0R3SmZqOTNjT2NWX2kxSGpiY01PanlLQVAwY0VwdA?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "title": "新聞雷達 (2026-12-20)",
