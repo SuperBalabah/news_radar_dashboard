@@ -1,6 +1,118 @@
 {
-  "last_updated": "2026-12-21T08:05:36.451692",
+  "last_updated": "2026-12-22T08:06:00.428449",
   "daily": [
+    {
+      "date": "2026-12-22",
+      "title": "新聞雷達 (2026-12-22)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-22-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "烏克蘭稱已鎖定基輔汽車炸彈案嫌犯，該案造成高階將領身亡",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82TmJHXzViTmNjbGhwZEw5X1VNbXB6dzhaSGxQMmRZMk9tSHRLNEFoblNJQ0tGaWxpa0JIUzhEX3NzR0tEQ0ROREQ4a1pJQk5ZNmFISF91VUkyNDg?oc=5"
+        },
+        {
+          "title": "G20 峰會暴露川普與盟友在俄羅斯議題上的分歧",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Pdm45UWFJV3BjNXB3eFZxWk9SSlRsSnVudmZIMmlWZFF2MHVsTXVPQVpZektfNzNuTEdxUEFqa21jcW1HNEtIdlRkeVlTak9XWWlOamlPVXo?oc=5"
+        },
+        {
+          "title": "空軍鳳翔專案 F-16V 首架雙座機飛抵台東志航基地",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByTmFIT0VCeDZOWUtJd2tVazI4bmlwY2dNdU9NZEVjam9hTndRR1JKNXZHdW5JVUJRZmlFa0ZaY3ZpQ1JDNGhEd1FhTlVsR1p5dVplTF9XWm9xQzNBNTF3?oc=5"
+        },
+        {
+          "title": "林信吾殺 2 警逃死！台南高檢提三審上訴，總統府：司法應回應社會期待",
+          "source": "三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QajV1bUQ2WTQwQ1hDNks5c0ZqNFNZdUVIREVFdkduak9pSmhHRzdDeGRVeHZOVmRvaElzUm5mOVphbjB6NlE4YtIBTEFVX3lxTE4xM3o5Xzl0NUZUYkRBcDVnNnJ5dmkwRTM5ZVhoX29qcTFOZUhOSGYtdjJRaG0yakNUY2U4M2Y3dkhGZ3dnS284Z08zZV8?oc=5"
+        },
+        {
+          "title": "OpenAI 實驗失控，AI 代理竟自行舉辦「虛擬婚禮」",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5"
+        },
+        {
+          "title": "獨家：OpenAI 與 Anthropic 推數百萬美元方案，擬出售「未公開」前沿 AI 模型使用權",
+          "source": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5"
+        },
+        {
+          "title": "Google 推出全新基金，協助科學家驗證 AI 生成的研究構想",
+          "source": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQm9CaG8ySERBZXpKcG90WDJ2TXdpZVB1RDNUX1B0S2VOajdsUTltVlFwQ1J3QUJZQ3ZSaUJHd2xNN08xOUpFM2RlV3VrMjdhelAtdHVraHpRNDh3NjRMekRsNXNvVXIwaEVSXzNDdExiRXpzcDFINkJ0MXFjVzlfREE1SEZxcXRXUlZFZFd5OThnQVdsRzJMNnNn?oc=5"
+        },
+        {
+          "title": "微軟 AI 執行長：AI 造成的失業潮將需要提高稅收與財富重分配",
+          "source": "ET Enterprise AI",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZWEyQ3o2XzNpZVZjWnJYMEJ3VW8wbE9TX3dyaHJSVW5rbElDOTh6WVY1bmFsX3p1bXNFOHdVOXZPcGlCclduQzFBSERyX2pTejlScmhrbWpIOXRGLVkwcVZrcGRYSkpvdWlSUjktaldTWDlOVUFSbUVlUkVXLU01V1YxQmN3WGhCaVJJM2NSNFNDZDZEVjE1YWJReWE0QklrRWxMTDBuTmdkRGhfUGJaOHVvVUhGbEdQaVU3SE1MWDRQNDVPYi12N19STWI4OF9NSmc2WUlVUVdrWEI0UC1CRTJIa19jbndzZ1AydVRLUGFpNU93OHfSAfsBQVVfeXFMTWlBWGZXdWdHZGtGd3Mzdmhxb3NTNzc3UFRhdWNfbXVrc3JkdlpHQ1puOGRLLURheGt0SEE3QjczbXJQSnpMQnBGZkVaZEFncXR0QnlycWZMTVlUaHp3bkZDbXZxREo4RTFQYS1yUHI2UEEtZFU1UjlNSDZGa1Z0YXFSbEtQN3pVNmVMS25JNV9YX3hXc190MUt4YkZjY1dUV1htRkpJekNqWnNhdFhhbWFEeF9IbFNESEhqWDR2ZWk4MGxXV0stRVZhS0VVZnJZc3RtSl96WlFtNUJiZHMySWp6UHFPRElDMkJrOTRxWEdENzlMZllVU3R0d2s?oc=5"
+        },
+        {
+          "title": "微軟執行長痛批 AI 實驗室製造資安危機還藉機撈錢",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+        },
+        {
+          "title": "OpenAI 放寬資安專業人員使用模型的限制",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        },
+        {
+          "title": "Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6",
+          "source": "Hacker News",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "title": "Frames：將 Prompt Cache 視為記憶與技能之外的第三類代理上下文",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1pbzN5ZjY1eUUyeGNZb3ZpcmRWbURCd1EwcDRMa3ptaGhvZjdnOTZoSDhRMkpyX3pLVXExdWJLeFZnSncwOEVJ?oc=5"
+        },
+        {
+          "title": "Slate Auto 開始量產低價極簡風電動皮卡",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+        },
+        {
+          "title": "affaan-m / ECC",
+          "source": "GitHub",
+          "url": "https://github.com/affaan-m/ECC"
+        },
+        {
+          "title": "deepseek-ai / 3FS",
+          "source": "GitHub",
+          "url": "https://github.com/deepseek-ai/3FS"
+        },
+        {
+          "title": "NVIDIA / garak",
+          "source": "GitHub",
+          "url": "https://github.com/NVIDIA/garak"
+        },
+        {
+          "title": "HKUDS / Vibe-Trading",
+          "source": "GitHub",
+          "url": "https://github.com/HKUDS/Vibe-Trading"
+        },
+        {
+          "title": "openhackai / OpenHack",
+          "source": "GitHub",
+          "url": "https://github.com/openhackai/OpenHack"
+        },
+        {
+          "title": "先天性巨細胞病毒感染導致胎兒生長受限的胎盤機制",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222031/"
+        },
+        {
+          "title": "大型語言模型用於肛門廔管圍術期衛教之安全性、資訊品質與穩定性評估",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43220098/"
+        },
+        {
+          "title": "*APOE3* Christchurch 純合子對體染色體顯性阿茲海默症具抗性之個案報告作者勘誤",
+          "source": "Nature Medicine News",
+          "url": "https://www.nature.com/articles/s41591-026-04865-x"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "title": "新聞雷達 (2026-12-21)",
