@@ -1,6 +1,118 @@
 {
-  "last_updated": "2026-12-23T08:13:25.402884",
+  "last_updated": "2026-12-24T08:06:10.449306",
   "daily": [
+    {
+      "date": "2026-12-24",
+      "title": "新聞雷達 (2026-12-24)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-24-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "BBC 遭伊朗列為「軍事目標」後向聯合國提出申訴",
+          "source": "BBC World News",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2Uno5U04tTTNzTEYyZWF0OEdVdXZMZ3MwdGJibWVzMmpyUFJhVXFsWlgySTBOS08xYmxpeUZaSmR1ekMxTVRTVkpDb3NDcm9FbU9hUEZpTlVqR28?oc=5"
+        },
+        {
+          "title": "美國聯邦法官暫時擋下川普政府遣返索馬利亞難民的命令",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+        },
+        {
+          "title": "立院初審通過國安基金護盤規模翻倍至 1 兆元",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Wk91ZFYyOVRrLWpjSmdfSXprU1V5a21feWRJU3BMTjFyUUI0Wm92VjVIN2M2SEdoXzJ6cXVESmUwc0ZucHdkWnl1aUxqTEdGeklFTzNVR2NHbE9GclE?oc=5"
+        },
+        {
+          "title": "台積電鳳凰城廠效應南擴，10 家供應商布局 1.5 小時車程外",
+          "source": "中央社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xMm5RaDJaWHdoM3VNRmU4aDZDdFoxYVJ2VUxYLTRDdVN6bkd5RXFqS1Vxb0hDajIxLUU4bVoyS3Q2bWwtNmV4UWFLa1FCUjVuazF6Qmw5bnhQdWRySkE?oc=5"
+        },
+        {
+          "title": "美國證交會施壓 Anthropic 遵守川普命令，要求將 AI 改名為「超級智慧」",
+          "source": "Anthropic News / The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5"
+        },
+        {
+          "title": "Google 宣布為 AI 代理導入即時安全監管機制",
+          "source": "Google AI Blog",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTRIN3dHdXVJM2JscF9fblVrdzBuVHg0UV9xakpvM2FhNG94dUJnUDZrMG5ZR0pHOUh0NzdTUFVUS0NPd1dhemtuVXVnMnFiT3U0WGk2OE4tSzdtUUtDZjl2aXZlZXZqWWVydU1LVVo5eWtCelNuanJEbDdkR1dDdUZHQ21DcFY3SzFSS0xkSFlydWh5UzFVSUQ4ZmNLSjM1MkZzUmNn?oc=5"
+        },
+        {
+          "title": "OpenAI 計畫在多倫多承租超過 8,000 平方英尺辦公空間",
+          "source": "OpenAI News / Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlh5S0t6alVnaHhmMmhGSUFGbkgyaEp5UHRucE9rNmtrb0lyVE9nbHpNQzY4MTJnYmUxZXdmdmZUSk1BQTcwNVNybHhzZF9IaUtuaEFLdWk3SzZNbFZhZ0F6TXdub0dtOWYtUVc4bXNuSUFsazRyWkxCVDNyOEhTenBDbndIdVhtcHktLXBEUVAzLUMteWRsR2VpRDVQb3B1clNIanlObWlsb19KbnFTcy1fRVdkQQ?oc=5"
+        },
+        {
+          "title": "在以 AI 為核心的工作世界裡，Microsoft Office 的下一步是什麼？",
+          "source": "Microsoft AI News / GeekWire",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1ZjQXdBX3RHLTh0a0JyajhZWlZMb3JNZms1RVk4a0lEdmVUX0YxVFdIR2I3dGZ4cU9Wc3Z2SFB0VGpNSDVKcDkzLWZwN3BBS2JyQXdqMWgtUWtxSFh2OHdGb29kcmRBT094Um5GQllEb01WNzd5YXViSGJyUk1iYml2d1AyV2JvN2p1SzJyRVlXZWtq?oc=5"
+        },
+        {
+          "title": "Cloudflare 揭露 12 月網路攻擊應變通報暴增 3,000%，AI 駭客攻擊全面升溫",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "title": "Palo Alto Networks 宣布收購 Terra Security 以應對 AI 資安威脅",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        },
+        {
+          "title": "特斯拉將首輛無方向盤與踏板的 Cybercab 交付給私人買家",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+        },
+        {
+          "title": "別讓 AI 評估指標騙了你：在錯誤答案上線前除錯 LLM-as-Judge 與 RAG 評估",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "FrontierCutBench：評估 AI 代理在專業影片剪輯與創作表現的新基準",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ya1dmNlRDUXJSUjZfMnpQY1Y0UkZRUE1XLVBmM3hRazZIRnh6NWZ3YTVSQ1JFazlRY2YzRy1IcUJQbzUzdC1j?oc=5"
+        },
+        {
+          "title": "n8n-io / n8n",
+          "source": "GitHub",
+          "url": "https://github.com/n8n-io/n8n"
+        },
+        {
+          "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+          "source": "GitHub",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
+          "title": "ruvnet / RuView",
+          "source": "GitHub",
+          "url": "https://github.com/ruvnet/RuView"
+        },
+        {
+          "title": "mlflow / mlflow",
+          "source": "GitHub",
+          "url": "https://github.com/mlflow/mlflow"
+        },
+        {
+          "title": "appwrite / appwrite",
+          "source": "GitHub",
+          "url": "https://github.com/appwrite/appwrite"
+        },
+        {
+          "title": "印度立百病毒（Nipah）疫情通報：泰倫加納邦累計 5 人死亡",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02586-9/fulltext?rss=yes"
+        },
+        {
+          "title": "醫療 AI 代理（AI Agent）權限控管調查：逾六成機構難辨代理人操作",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xb050Y1NzcXNmSFRLNHh5dl9mLW5Qc1I5ZlJEelcyQnFpNlVVbDRGSUo0aXVFQnlIYlFCSW41WVFkX3RhbnlGczNlSkhuVXJFX2c?oc=5"
+        },
+        {
+          "title": "2026 年 Wakley Prize 醫學職涯學習經驗徵文評選",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02510-9/fulltext?rss=yes"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "title": "新聞雷達 (2026-12-23)",
