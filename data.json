@@ -1,6 +1,123 @@
 {
-  "last_updated": "2026-12-24T08:06:10.449306",
+  "last_updated": "2026-12-26T16:38:26.254851",
   "daily": [
+    {
+      "date": "2026-12-26",
+      "title": "新聞雷達 (2026-12-26)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-26-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "查德軍隊遭博科聖地伏擊造成 56 死 145 傷，湖區反恐情勢惡化",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+        },
+        {
+          "title": "波札那 37 億年古老大陸地核出現裂縫，改寫板塊構造認知",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+        },
+        {
+          "title": "台鐵 132 次新自強號於台南柳營站撞月台出軌，暫採單線雙向通車",
+          "source": "UDN 聯合新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HYUtrSFZiTmdSU2ZpZ0J2N1BtbEVDTUMwTVQ3R2ltZU5mRmotbWlrMjM0VE9SbElUZks5NUxVMmE2RUlON3BEb2JIX3I5Z3Bm0gFWQVVfeXFMUG5WWFFqRDNwY2YwYVNydkZjZExtRXFzaTJzS3FwdjhSU3ZPM3ZlcVE5UFdSMnM5aUwyQU4zOUlpQkQzV0Vxb1BPaWxmaXo2V2otZXp5d0E?oc=5"
+        },
+        {
+          "title": "美超微疑成輝達晶片走私中國後門，引發美方與供應鏈高度關注",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45MXpvZFRNUTVpTUQwb2taaGt4Wm5IbzNqeWtoM0VVWlM1OGVWdmlnakM5WGZseXNQUXEtWm95TDFQSWMtX0Q5d2dKcWxySldoTmpreWd3RnUzOTQzSnRn?oc=5"
+        },
+        {
+          "title": "Sam Altman 坦言 OpenAI 模型能力提升「大幅放緩」，恐衝擊微軟布局",
+          "source": "TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ya0VsXzhNQkt3X1B4dURSSG1TblZtM0k3TVJ4VXdTSTN2ZnBQTldMdlg5ZDZKX1RXWTltdkhoUnVnMk1KaE1aYi1iNWZjV1k4c2JSdnVzZk1RR3RIVW5IVHZHd285OTlH?oc=5"
+        },
+        {
+          "title": "內部 AI 代理全面接管開發流程，Anthropic 員工坦言「快跟不上 AI 的速度」",
+          "source": "WSJ 華爾街日報",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5"
+        },
+        {
+          "title": "Google 資深 AI 研究員請辭，警告「AI 車諾比」危機並呼籲放慢開發",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5"
+        },
+        {
+          "title": "微軟揭露 AI 驅動網路攻擊成本極低，鎖定 25 家金融機構竟只花約 30 美元",
+          "source": "The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1JhZ1Y3WWRTdE11YXpWMm92MjZmUTFYUXdYc3kzNTVyLWYzQTd2S24zUlpxVWhJczJCREVhSEJYanZKbTZYVGtkdDJuYjJ1OV9iTWRxNnlVRmJ2QnB6MDAzZlFBaXRPZ0JodTFqdTQ1bXItSDdDb2M3QUtEZ2M4M1BWQQ?oc=5"
+        },
+        {
+          "title": "2026 年成為 AI 圈「不滿研發太快而離職」（Pace-quitting）興起的一年",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        },
+        {
+          "title": "超薄磷化鈮（NbP）導線在電腦晶片中的表現優於傳統銅線",
+          "source": "Hacker News",
+          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+        },
+        {
+          "title": "開源小型寫程式代理 OpenFrogNano-4B 登場，表現超越其 Qwen3.5-4 基礎模型",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "ArXiv 研究探討長期 AI 代理的「專用記憶寫入器」：學會什麼該記住",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Xby1IY1pBcGhDb21GdUhUaUw2aHBYSzhncE9PVklhWUJyR2pDQ0lHNTVGbGotQm15Ml9NbGJ6VUlnY2pBSE5F?oc=5"
+        },
+        {
+          "title": "摺疊手機終於在 2026 年迎來市場突破",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/"
+        },
+        {
+          "title": "pingdotgg / t3code",
+          "source": "GitHub",
+          "url": "https://github.com/pingdotgg/t3code"
+        },
+        {
+          "title": "pydantic / monty",
+          "source": "GitHub",
+          "url": "https://github.com/pydantic/monty"
+        },
+        {
+          "title": "BerriAI / litellm",
+          "source": "GitHub",
+          "url": "https://github.com/BerriAI/litellm"
+        },
+        {
+          "title": "google-gemini / demolab",
+          "source": "GitHub",
+          "url": "https://github.com/google-gemini/demolab"
+        },
+        {
+          "title": "Gamer92000 / echo-dot-assist",
+          "source": "GitHub",
+          "url": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "title": "年逾 50 歲族群特定生活習慣與流感風險關聯",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbklOcHdCMWE5Nlg3TTNjZkF5N0hHTlBoeG5JNDBDNy1WZEFRbVRBSTBWaVc2TUFmWFBYSzFHLWhUYTNfTk90RnExVDJ1aUJpU3FkUzZ6M1Jsc0hMNjhuSzhxZUxVUDBpdDg1dzEwc0tScHdoNHJ4MTMzVHc5VG94SllIVHVUallZakU4Q1hXdUZZQQ?oc=5"
+        },
+        {
+          "title": "轉移性乳癌一線治療：標靶合併荷爾蒙療法之臨床新數據",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbklOcHdCMWE5Nlg3TTNjZkF5N0hHTlBoeG5JNDBDNy1WZEFRbVRBSTBWaVc2TUFmWFBYSzFHLWhUYTNfTk90RnExVDJ1aUJpU3FkUzZ6M1Jsc0hMNjhuSzhxZUxVUDBpdDg1dzEwc0tScHdoNHJ4MTMzVHc5VG94SllIVHVUallZakU4Q1hXdUZZQQ?oc=5"
+        },
+        {
+          "title": "美國大型研究：脊柱裂與腦性麻痺女性之子宮頸癌篩檢率差異",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNbnBVNjVYVzRCbmtjUGMzSHl5a3FWX2dNSXFWaVVNRDFJNnBzcE5nazl1VlFTbkItWUdyNTlyUWV4eG9wMlJOQzJLT2MzSDRISXhVd1RsMjBWUjVYT3lka2NSaExjZWVLVmo5a0FrQnFLSzV2NlByd2JPcWJkSXpKbUVNSUZIM09iRjJyTmJYV09QR29yM2Q1MngzUDJuWHJST2pSNjlVbTI0ZjRVcE53S0RqamRITVlQc01JX29GZnplQVRlS2Fta3hicVNSVDVVeTdMTnI4Nk10VXVseGhlajZZWkl1bjJUS0pwTXpaOVB5cDU3OEtLWmVZMTZOYW11ajdOd1JHRGxRbFRHQXkweWx2S1BHbUdmN2UwTURyVG1yV0ZnaGctRTZfb0ZxcThjQVlxVjQ4T194dkd6TkRiQmRtNEl1MWN3MlJpLUI1Unl0dWs0QjZpMHBSOEpnaW9JcmZJT2NKQnhoT0hZRXdDaXVpemRwQTF2TkdpSEozdldPVFdqSXgyY3ZfLXRSdkE?oc=5"
+        },
+        {
+          "title": "《Syst Biol Reprod Med》探討人工智慧在科學與醫學領域的挑戰",
+          "source": "PubMed AI Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241976/"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "title": "新聞雷達 (2026-12-24)",
