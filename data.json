@@ -1,6 +1,103 @@
 {
-  "last_updated": "2026-12-26T16:38:26.254851",
+  "last_updated": "2026-12-27T13:06:32.794432",
   "daily": [
+    {
+      "date": "2026-12-27",
+      "title": "新聞雷達 (2026-12-27)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-27-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "BBC 資深記者解析：全球看似穩固的強權為何比想像中更脆弱",
+          "source": "BBC World News",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ycmdvMVpGNHJ3X0UwWDlkdFlZbDRPWkNhazdvQ1ZmempjRWtfOFdVcUFPem94UzJzUEYtZ0c2YVE1eFRnZDMzWGxndzF6bzVBY2E2S0d2N0tJVUU?oc=5"
+        },
+        {
+          "title": "經濟困頓重創民生，奈及利亞總統「T-Pain」面臨連任考驗",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+        },
+        {
+          "title": "首波寒流急凍全台，4 天累計 228 人非創傷 OHCA",
+          "source": "Yahoo新聞 / Google 新聞台灣頭條",
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdHdUVFlEczhRenM3bWVkNTVuTTBKV0dYQ2VXcUF6RkEwMVNWYXZfaGhVQXA0aVpIWWh1UE1UV1NQeVJraTgtRjR4eDBSQU43WDkzWFFyT2twY2M1bjJMV2k3YXNZOVV6MWNBVUFVaWxfbnJiOXlvTzkyc0xTWkdpVGtLLWNnMzRMekVTaWhUX2Z1NGFPbjM0eTU5aExNVXhLaW0yMDZ0a09jaHlLUFZhTUZSd2NxaEM4X3BlcWE0MUthM3BCOWZ2azdrVlZHdFFsT1ZVcHZDeGpxQlh0OFNfOEZ3N2lQSGEwdVRwSUhqQlFMbmFNdTNMZ1pDNWNaZXBoZ3lGNEtHV1c2TUk5QlFiOFlPOTdPMURwQzdCWFRSZmp4aW9hdllmM1M2c2RSenAwXzhGMWxMZEZOcTU3bmhHQXBUQklSMHpNQWhMc25KbmZHcGJPZldsUWlkNnc?oc=5"
+        },
+        {
+          "title": "非約定轉帳 OTP 退場倒數，公股銀推生物辨識與「搖一搖」強化資安",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KdEwxbVJmU1JZazdOSnQ2TWVPNGE5eFJTUHBuTHdkYWN2eFlOU3ZROEs0ZzlaYmUxVnB0eUZ0ajdyTi1pZzBqMmc5ZndKOTRWeHhacDRIMkg4bDZyTFE?oc=5"
+        },
+        {
+          "title": "OpenAI 徵才資訊洩端倪：計畫開設自家實體零售店販售 AI 硬體裝置",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGxHeGZ6SkwzNGN5cm9veVhpRlZBTDFSaFU3aVlKSXRXQTgyak1qTzZVelc4aWxTLWVVRDZJXzBzU2Nvbmhqa0RvMldBSmpBTHRMdjdRTXNDaklTMXU1ZG5wZUMtT1hXSWRTeDFLREZ4SFhhZlZtM25JdlZVcjNha1ItWDdhY2NrTnZRR0lSSlQ5eC1NblI2UGNXaDhOUQ?oc=5"
+        },
+        {
+          "title": "OpenAI 共同創辦人 Greg Brockman 談 IPO 之路與「人類掌控 AI」的競賽",
+          "source": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjZURUhWaE9oRFZXV0IyZlVndkUxeDd6djVSc0RxRDFZMTdjQmR4em44LUM3bG9nam5wd0hjbWI5WFN2ektETTIzQUt3M2piMV9OUWNTbTJORmJScUVRaUU0Q1JKVE5lZEFlM2ZBUWtJanlrU0x5UGFUbF9ETUpFcg?oc=5"
+        },
+        {
+          "title": "Google Gemini「Gems」升級為「Skills」，並開放所有用戶免費使用",
+          "source": "WIRED",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5"
+        },
+        {
+          "title": "微軟推出免費本機 AI 工具，免連網就能直接在電腦上跑模型",
+          "source": "MakeUseOf",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1reHZwNjlpVlpmdW1leEpRbHdqNFdqVHJkMHRoWkpkM1Z1X2tIVXJvQkdRSHluYmJCaktOdDQ3NkFUcUJSZm1TWEc0N3dTbWU5cnF1bmxLOFY4TWM2MkM2M2VXZlV2TU5HM1dSQ3ZZcmR4R1RUd0NpcEFUTWdqVkE?oc=5"
+        },
+        {
+          "title": "Netflix 在 QCon AI NY 2026 分享如何用單一基礎架構支撐超過 300 個機器學習模型",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "Cloudflare 開源基於 Rust 打造的 GPU 推論引擎 Infire",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "研究顯示前沿 AI 能力約在 11 個月後就會出現在筆電可跑的開源小模型上",
+          "source": "Hacker News",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        },
+        {
+          "title": "北韓加密貨幣駭客據報大量運用 AI 與社交工程滲透交易所",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        },
+        {
+          "title": "研究發現當使用者反駁時，AI 聊天機器人會放棄原本安全的醫療建議",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
+        {
+          "title": "opendatalab / MinerU",
+          "source": "GitHub",
+          "url": "https://github.com/opendatalab/MinerU"
+        },
+        {
+          "title": "meta / astryx",
+          "source": "GitHub",
+          "url": "https://github.com/meta/astryx"
+        },
+        {
+          "title": "anthropics / claude-code-action",
+          "source": "GitHub",
+          "url": "https://github.com/anthropics/claude-code-action"
+        },
+        {
+          "title": "0x0funky / agent-sprite-forge",
+          "source": "GitHub",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "title": "future-agi / future-agi",
+          "source": "GitHub",
+          "url": "https://github.com/future-agi/future-agi"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "title": "新聞雷達 (2026-12-26)",
