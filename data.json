@@ -1,6 +1,103 @@
 {
-  "last_updated": "2026-12-28T08:56:10.381820",
+  "last_updated": "2026-12-29T08:10:45.281295",
   "daily": [
+    {
+      "date": "2026-12-29",
+      "title": "新聞雷達 (2026-12-29)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-29-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "川普證實達成協議，將紅十字會總部出售給川普圖書館基金會",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1OU5rMWhyN1FuUVdnMlQ0MWdLSXU3T1p2U0F2OU5uUXNockk4N0FJVVp4QlFaRzd3akxtcVlZd1RBWGtVb0RUZkVhSkdmQS1WVVc4WGpYSGFRbHM?oc=5"
+        },
+        {
+          "title": "「這是一場反抗的展現」：群眾聚集參加真主黨指揮官的送葬遊行",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WdkZBLUVkdk03Z0JpbEZtbWFPWmJOTmYzVUwwSExpQXY2UDNDWTBqZF9kR3Q0c05ZN1JsNy1QSTdpUXhfQWxCbVZLNXZLcVNHNFpJdEhqOW4?oc=5"
+        },
+        {
+          "title": "11月景氣燈號連12紅，持續刷新史上最長紅燈紀錄",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HbE45VlJtZnhOdUdXM1F4NDBpdmlERGZUT1l2RWV6VWs4aktMQk9jbWU5bFhhNFo5TExGS2dId2tlT29YN0hpZGUwU2JWNzZRTWNtQzdwMzMxS3dGdVE?oc=5"
+        },
+        {
+          "title": "鄭正鈐遭檢調搜索，民進黨團表示尊重辦案空間：國會不能置外於法律",
+          "source": "NOWnews今日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52ZXREX1N2YkRNUFpSRFJRVjdXQ1RmWkZ1MUp0Z2YtbWQ0MEhtVU1lbi05eFpyZXB5ZXNPSUtWSHEzODRQYTRnQ2hsbGw?oc=5"
+        },
+        {
+          "title": "法院文件揭露：前 OpenAI 與 Anthropic 研究員詳述降低安全標準的內部施壓",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5"
+        },
+        {
+          "title": "前白宮 AI 沙皇 David Sacks 呼籲國會出手制衡 Anthropic 的影響力",
+          "source": "Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlFmZEV4NDlLU3JtN0U2VFgyMTU0UXVmUGJHRnNjb25QZ2Eya2RDbXpjNFJjdjdJSXV1MXZ0UFF5SWFZOG5Bemd2dHZEUmx4RUlBRGtnWWx1dHd1YjNWQjYzN3JKUHhnTFdWX2prT0FZMDBZMzFCZjQxQzBoZG1JMVdaZVVHcmhPdjRPUHpQWm91QWxMT29WOV8yV3dRNkRGdXc?oc=5"
+        },
+        {
+          "title": "Google 的 AI 代理正式登場，外媒實測這 5 項任務",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRF8yTUlNT0tUU3hqS1ZoSXhRMEtMVE44bjIxNk9kLUE1ZGFUa3BKMXpkSWM1SmNyLUNIX3BFaThyNjhGdDJEY2FjM1U5bHdPcWE1Vi1RdG02dnJDc1EzNXRXNC0yNXhiY0JhMlh1TXJmdHd0bUJQS2kzZ01fdmRDMzF2RkVMRWZ5dWJPdTV6QQ?oc=5"
+        },
+        {
+          "title": "微軟執行長 Satya Nadella 針對「AI 燒錢狂潮」發出警告",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQU5NZEFPRVgxZGVuLXkzQS1CT0dTWU1KTHAxQWV5OGdPbVlCQUhuSjl3WnBNX0swVkNheXZRQ0gycllaSGJSNTB1WnhSbEVaUHVydG01UUU3Y0k3OFhtTW03N3JVY0VnM3pHa0tDblFwUVlaMS04aEdtYUpwa3VBNi1kVDRraUZpTVhDcmtfcTExWk5rRVZuTHhQc0N3eGdDbFVuRXh2RWxrOEEtWmpkdENXXzdlYmdwUUFYNm8yNXlZajBaQ2IzVEg0QVpMajE1RUhzOQ?oc=5"
+        },
+        {
+          "title": "Megaspeed 因涉入輝達晶片案在新加坡面臨刑事起訴",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        },
+        {
+          "title": "AI 在 2027 年給勞工的「禮物」可能是更多待修補的資安漏洞",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        },
+        {
+          "title": "靠「猜字遊戲」指標能讓 AI 保持在人類掌控之中嗎？",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "title": "當 OpenAI 直接把你的產品路線圖做出來：2027 年 AI 創業者的 5 個教訓",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        },
+        {
+          "title": "Hardwood 1.1 進化：從 AI 原生 Parquet 讀取器升級為支援本機與 S3 的平行寫入器",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "Thysrael / Horizon",
+          "source": "GitHub",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "title": "thisnick / agent-wechat",
+          "source": "GitHub",
+          "url": "https://github.com/thisnick/agent-wechat"
+        },
+        {
+          "title": "google / or-tools",
+          "source": "GitHub",
+          "url": "https://github.com/google/or-tools"
+        },
+        {
+          "title": "sergebulaev / linkedin-skills",
+          "source": "GitHub",
+          "url": "https://github.com/sergebulaev/linkedin-skills"
+        },
+        {
+          "title": "美軍醫衛研究：兩款熱門瘦身藥具高度成本效益，替爾泊肽成效最顯著",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQcmJ6Wmlfbzg3Q2duaW93Rk5RTmtxbWd2SnRNbm1GQnFTZkptcnM0SmlteHJiTWVLclhPbDBPXzY5VjBfeW1WdkVQejlGQlZ4aUZMeUUtd0RTWmNVbzJxZnhrdGx2eVVTTXlaQnRBLS1hYXU2MXB5MVQyNEVjNGllbGxUZTVwLVJqdE1XcVJodXVXelN1X3FXdmtLV0lNOTEtc1VZZTZZZEctd1FOVkFJU0lBM3hxUTFEMXV0U25RUWhzNFNFOWVsdzhsLW5kNjkzZmh3c1dPSk5pUVFSaC01QmVJT0J1TzJtcE5HX1ZyclR1WGgyMkllT3ZBbkRnNndzYnYwdGNOb2RjTmhhZVVOTWxHOE5PdlhhYWxISm5nZ28xeEtkdUZ2aTE1dUxieGl1T1I2RUFLSndRNl9LT2hTQ3Y0VFNyZjA3LXcweEsyOWNEVVc1MlVfb1RqQVhfa2VkdEdSbk1ocjNHbFcweURkTDI0OTVYU1JTeW1SNUxKMTllX08yQ243Z29YeXRMdWhVNXBQNTRsYkYzUQ?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "title": "新聞雷達 (2026-12-28)",
