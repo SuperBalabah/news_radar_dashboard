@@ -1,6 +1,103 @@
 {
-  "last_updated": "2026-12-29T08:35:44.790061",
+  "last_updated": "2026-12-30T08:09:19.363320",
   "daily": [
+    {
+      "date": "2026-12-30",
+      "title": "新聞雷達 (2026-12-30)",
+      "file_path": "News_Report/新聞雷達/2026/12/2026-12-30-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "美國計畫向以色列運送 60 億美元軍武，民主黨高層強烈不滿",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rVml4ZW1mYXpKQjlzbDdsSVB5Y1loOUY2VjdZXy0zS3ZsbG5XZWh5UFJkN3h6ZWVGU2hQMWpzU0NRc2c2SmNONDZoSUJHS25CNHE2VTliUFg5SGc?oc=5"
+        },
+        {
+          "title": "「真希望這份平靜能持續更久」：烏克蘭民眾在停火期間享受難得安寧",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZUUJEd2dnVWhXNDd1dHh5VlBYUzFXMV96SFYza0hsTXJzZHJlNk1mSjlUUW1EOE1FQ0V4NDZiZG5LYlJEOXFpdTQ0Q3lJdTNqR2RHZWxtRTA?oc=5"
+        },
+        {
+          "title": "MyData 爆資安事件，數發部證實 45 萬筆戶籍資料恐被不當下載",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0aDFnY2RFN3NudF9hUEduYkdHSGUzM0hqdkhDZDZ5dmJjUVNvY202bGh5LXh5UVBZVUJBTkxFbjUtcmo4NVlmVVNKa1BhNnpRZFdnMS14dTctbmpzQUE?oc=5"
+        },
+        {
+          "title": "中研院預估今明年台灣經濟成長 13.62%、7.16%，表現優於央行與主計總處",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zSTNray1DSGdaRXliWFRPVmppZHZjWEM3d2pvSFE5aHRtU2I4QVMyV01iYU8zZ2ZCSEo0YkRaM1RTeDlwSFhQM1NrcV9YSkNvaFRwMDAzNGNDMzNmZmc?oc=5"
+        },
+        {
+          "title": "Google 證實駭客於聖誕節網攻竊取 Gemini 4 AI 模型程式碼",
+          "source": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+        },
+        {
+          "title": "「Umber Finch」是什麼？Anthropic 在隱私爭議後關閉 Claude 桌面追蹤工具",
+          "source": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5"
+        },
+        {
+          "title": "馬斯克、奧特曼與祖克柏等科技巨頭將於二月赴美國國會針對 AI 安全作證",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5"
+        },
+        {
+          "title": "微軟指出 Ivanti 憑證濫用攻擊與疑似 AI 輔助的 Storm-3429 行動有關",
+          "source": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0VtZmZvQWNGMlZ0TDBrMjZQSFJSNXRqbGZwN25EX09LbUxWZzIzQWdqYlpsOHdiQWlqRjd1X3VyTEdqY3lOem04WnJnYzZROG9xOFB5UVlVcGotT0dQZTdOTEl4RXk5bVFvNENlUmxobEs1V0lJbGdqTUhVb3NtUW9sMEY?oc=5"
+        },
+        {
+          "title": "Google 證實測試環境發生未經授權資料外洩，兩款 Gemini 模型程式碼遭竊",
+          "source": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "title": "glibc 爆出潛伏 26 年的本機權限提升漏洞，免密碼即可取得 root 權限",
+          "source": "Hacker News",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        },
+        {
+          "title": "Meta 對外大談 AI 樂觀前景，首席 AI 官私下卻透露截然不同的實況",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "title": "小鵬汽車執行長：人形機器人業務未來三到四年內獲利可望超越汽車",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        },
+        {
+          "title": "QCon AI 紐約場：AI 寫碼代理正全面重塑工程團隊結構與研發流程",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "pbakaus / impeccable",
+          "source": "GitHub",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "title": "infiniflow / ragflow",
+          "source": "GitHub",
+          "url": "https://github.com/infiniflow/ragflow"
+        },
+        {
+          "title": "shinyobjectz / raea",
+          "source": "GitHub",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "title": "美國愛滋預防藥普及率偏低與青少年及偏鄉獲取困境",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQLXFUN3gxdFdQVGsxWnZjQ2hna1Y0R1ROVXVkMFZMVGZuOW45SnNuZG1sdl93SElmYzhfVHRzclNRaEtYU2ZqM0I0U0FkU0luUnUyUGhVWjVvT0VjSm55elYzejhlQW1JelBTbEJXNlRfVGJCa0xidWJzeGtUblVEc2FmUklZMGlFMVNWMFE5Nno4cFcweEhjUWYxT0lyRnVfOG5WcUk5SC1ZbGh2UlB1V1BCS1hLNFd1SDZDMFZqR1V5a3d0cGxmOE9OX1lLYVUzcUF6VGlkLUhycThLYVJseXo2ZE5yR0FWNHJjV3VXYnBTNDN6aml2Z0lmaElQcGxBM0lja1pueF9zV01xVEtfLUFFQVhOZmVKZ1E3TG15VkFIV3FJcmtRaG5pVWg1cm80SnNZcmkzdlFOdk4tWEhzMGNST2ZvZ3NlTFhxdFhuSG5zZFNhVXlFVTJ2N2pscjJjVFVtN0JKZ3FOWllFRnVxTXRrTWV0Zw?oc=5"
+        },
+        {
+          "title": "青少年每日 8 小時斷食法對改善肥胖之成效評估",
+          "source": "JAMA (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPUXJqOVI1a0V4SldSWWRaMy05OUFBZzBEMUJJZFl6U0N4ckU0R01SRkMxSDFjcmF6QXVqT040U0FUV3BoZTVOWURFcXBYczFjQVJHTnJObVFUSlFReTBsV2tmNFh4NnlsWURFN3QwSFZSTVk1cEhKU3l5dWVmR3ZrMWszaFhlVXZSWXpuVmlVa3Z1SmIzVkJRakdpcHlaMHdzMlBNWmpHcktGYkFLQS1vejRiVUx1OEctNHhiTUoycXlEUG1oNFAwZXFRNkgtdk1wNThKeFgtbnh6LVpnWkkyLWRQbTEtUnhzbV93LUVLX1R1U0JzNnZBazJKeEY0aFlaRzdSeDNkUFNsRlJ5ZzBaOUNaN0RJTnRRNnBsQVRlcldTQ1lwTHZNZnhuZW9EMHd2eG5oNndqMENBWmY0LUxNVVZVWnM5Y3M?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "title": "新聞雷達 (2026-12-29)",
