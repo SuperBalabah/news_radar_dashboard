@@ -1,6 +1,128 @@
 {
-  "last_updated": "2026-12-31T10:14:14.489235",
+  "last_updated": "2027-01-02T16:02:16.202268",
   "daily": [
+    {
+      "date": "2027-01-02",
+      "title": "新聞雷達 (2027-01-02)",
+      "file_path": "News_Report/新聞雷達/2027/01/2027-01-02-新聞雷達.md",
+      "headlines": [
+        {
+          "title": "川普表態拒簽嚴格限制 AI 晶片出口法案",
+          "source": "BBC World News",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5"
+        },
+        {
+          "title": "剛果民主共和國與反抗軍達成一個月「人道停火」協議",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+        },
+        {
+          "title": "蕭美琴 3 度成功訪歐：赴奧地利展開文化外交",
+          "source": "udn 聯合新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43cXRoX1lValRaY1pnakJzOGxZaE5tUzVZYVQ0SDRQWGNlZTJBOVRVZDQ0T3F2dHppeTBzT2ZkMldwQjJwQ0hFYmtuNHlCYWox0gFWQVVfeXFMTV85eGhydWRrN0JUNWZHR3VxRjBGNm1qbmZHSTMzdGVRWkhPVUEzVzIxOGRkWnVHYmZWcHduSXJDS3cxZkU2TFJrenJ0bnFFbFZpWUc1OFE?oc=5"
+        },
+        {
+          "title": "國民黨立委補選名單出爐：徵召黃敏惠、魏平政，台中市禮讓民眾黨",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sSXVnbVdteHJxNHdVRHg4TS1sTWxaVS16eG9la1VtX2d2ZEZsTk1GRjUyVEwtdEV6bHdzVFFhMDRHZ3hQTC01UkM2MDVWaHdRUDJjbURNWG45eGRoS2pZ?oc=5"
+        },
+        {
+          "title": "紐約州《RAISE 法案》正式生效，OpenAI、Anthropic、Google、Meta 等全數納管",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5"
+        },
+        {
+          "title": "Google 在 AI 競賽把「用戶同意」當減速帶，付出 10 億美元代價",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVYc0NBbnZjTzQ2RHh2VktRSFVKUUx6S3hyV3hKc2xrdG1iNGl4Q0pxSjd1UVhFQWIza3VfZ19sNnRJbWY5U05leGlTWmEzYzFCRV9ESlJRaGtUY1lkRllVSUgtZTRxWFdXbnBlbjUtQ1dEaG1FaElnZVl4STMxS0V3?oc=5"
+        },
+        {
+          "title": "微軟推出 MAI Cyber 2 Flash，改寫代理人資安防禦成本結構",
+          "source": "Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaW5hQjR4aW5UTWc4ak5pVTdrSDVXak16ZnNyNjNYaWtiUFcyVVJac0ZUSmpoNU04dmJ5bktfNnNRV2k5aFhTRTd4VFQ5eVRuSUZoZ3pUMXk0OWdnT2pXaWNLOEo3TXpNQUMyM1NYTkNLTjNzV0lTUDhqYnIxODBvVE9FSnUwYm0weFJyeHhTeHpQOXpMVFhQbzNsTUhNa0xwem5peV9fV1BGU2FFanZ1MEVJb2J6eVFEM1hpRVgtdlZteHVESWdz?oc=5"
+        },
+        {
+          "title": "微軟 AI 高層預測：2027 年恐出現嚴重的 AI「失控事件」",
+          "source": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeVVaYkh6U0llTDhBbHNlOHlIQ00zSEZnNmZXUi1DUjRTZFpMUkJmbUFpZFNCSFJscldCUUJ5dmpwc05aNUw0MkJuMUtQZEpYSTI3M3dCZ05BTDcweDlEZlh6SVBzSy1RSnNHQkplc0dhOFJ2UVBRdFhTS2N5RTkteVhwWGJzZjY3MlJmaklrUHnSAZYBQVVfeXFMT3pjQnRGdVF4eS1TQzN1YTBGbGh5UG92anZQWkpoU0FYaEYybUMyMzAtWktBRXVUMTZWdV9BWm54cnNwUlJ5QzJnb29UbEhGMzduemlNdkl2OXhlam02MlREQ3Azck5BX0FJUzZfWjhjRURLT1cyWXRFR0lzaXVNLWs2S3dvbC1QX0lEU0J4LXZxa0x0Nzln?oc=5"
+        },
+        {
+          "title": "AI 代理三天內設計並完成 28 奈米晶片下線：Vibe-Attention 通過矽驗證",
+          "source": "ArXiv cs.AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YRm1oakx6TDV1RkdMYUUwZ1gwM1otOERmMkI1d29kYXpyQ1NXdkVJVlFzNWItVVBvcl9KRWh0TktjUGp2enVF?oc=5"
+        },
+        {
+          "title": "Google 與 Harbor 聯手推出 ATIF v2.0，統一記錄 AI 代理跨框架執行軌跡",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "TestMu AI 發表 Embody 沙盒環境，讓 AI 代理直接操作真實手機與電腦",
+          "source": "InfoQ AI News",
+          "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        },
+        {
+          "title": "回顧 2026 年 LLM 關鍵轉折：工具在迴圈中運作的一年",
+          "source": "Hacker News",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+        },
+        {
+          "title": "2026 年 AI 陣亡名單盤點：那些關門或不如預期的計畫與新創",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        },
+        {
+          "title": "NVIDIA / SkillEvaluator",
+          "source": "GitHub",
+          "url": "https://github.com/NVIDIA/SkillEvaluator"
+        },
+        {
+          "title": "unslothai / unsloth",
+          "source": "GitHub",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "title": "t8y2 / motty",
+          "source": "GitHub",
+          "url": "https://github.com/t8y2/motty"
+        },
+        {
+          "title": "hatchet-dev / hatchet",
+          "source": "GitHub",
+          "url": "https://github.com/hatchet-dev/hatchet"
+        },
+        {
+          "title": "OpenBMB / MiniCPM-o",
+          "source": "GitHub",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "title": "Zidesamtinib 用於曾接受治療的 ROS1 融合陽性非小細胞肺癌",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511031?af=R&rss=currentIssue"
+        },
+        {
+          "title": "具中度中風風險之心房顫動患者的抗凝血治療",
+          "source": "NEJM",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2613881?af=R&rss=currentIssue"
+        },
+        {
+          "title": "醫療領域網路安全：病患安全的新維度",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes"
+        },
+        {
+          "title": "尚比亞愛滋病毒防治：Lenacapavir 藥物推廣因短缺受阻",
+          "source": "The Lancet",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02641-3/fulltext?rss=yes"
+        },
+        {
+          "title": "逾 15 萬名子宮癌患者數據顯示臨床試驗資源存在族群與城鄉不平等",
+          "source": "JAMA",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQdGdJazA5Zk1jYWIxZmVSM0FMU0dyYnVpQnltaEFXM0x1Ul95dldkVWhvMzRLRFRieTNrNTFvR21QQnB4WV82YWJuNlN3ZVpQZHdpYjZiem1VUXY5NGZjSjVWR2lvVC1qbHFVTWVNWENNWDlyeWdhUTUtckpYb2FnUVZJODAxOVZKamZqTEhhc1JDQlkzb2ZWVW0xWUMyTHNNQ29vRTZYbENCNnRuLXBZSVg2R2hSeVBjMnBIWmJ2WURhY2NsanRnZFEzbHBJYXI1clVzOGVma0RxRkUzaGxxMWw5V2VsT3ZVdkl6YklqTVVYMnNxU2c3dGV2RlV6VTBKeFJOVS1QdFZaZFNsVlkxOUljZ2tMZDJWSVQwM2hGcGliaTZTMHdQWVpscXF1SVg2VEZwaXVUdER2RzBac0JGSlZzcXlxclkyQk5pVmZRR0JZSWIza3dVMkZRVkhEdw?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "title": "新聞雷達 (2026-12-31)",
